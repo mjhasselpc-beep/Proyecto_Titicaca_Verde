@@ -1,14 +1,31 @@
-﻿title: Titicaca Verde
-description: Proyecto ambiental para la conservación del lago Titicaca.
+﻿# CONFIGURACION GENERAL DEL PROYECTO
+
+title: Titicaca Verde
+
+description: >-
+  Sitio web ambiental dedicado a la conservacion,
+  biodiversidad y proteccion del lago Titicaca.
+
 lang: es
-baseurl: ""
-url: ""
+
+# CONFIGURACION DE GITHUB PAGES
+
+url: "https://mjhasselpc-beep.github.io"
+baseurl: "/Proyecto_Titicaca_Verde"
+
+# CONFIGURACION DE JEKYLL
 
 theme: minima
 markdown: kramdown
+encoding: utf-8
+timezone: America/Lima
+
+# COMPLEMENTOS
 
 plugins:
   - jekyll-feed
+
+# PAGINAS DEL MENU
 
 header_pages:
   - index.markdown
@@ -17,11 +34,18 @@ header_pages:
   - soluciones.markdown
   - galeria.markdown
   - noticias.markdown
+  - participacion.markdown
   - about.markdown
   - contacto.markdown
+
+# ARCHIVOS EXCLUIDOS
 
 exclude:
   - Gemfile
   - Gemfile.lock
   - README.md
   - vendor
+  - .bundle
+  - .jekyll-cache
+  - .github
+  - node_modules
