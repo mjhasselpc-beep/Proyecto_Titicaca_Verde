@@ -1,0 +1,381 @@
+*{box-sizing:border-box}
+
+html{scroll-behavior:smooth}
+
+body{
+    margin:0;
+    background:#edf8f3;
+    color:#183b35;
+    font-family:Arial,sans-serif;
+    transition:background .3s,color .3s;
+}
+
+[hidden]{display:none!important}
+
+.navegacion{
+    position:sticky;
+    top:0;
+    z-index:100;
+    background:#043e35;
+    padding:18px 3%;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    flex-wrap:wrap;
+    gap:15px;
+    box-shadow:0 5px 20px #0002;
+}
+
+.marca,.marca:visited{
+    color:white;
+    font-size:19px;
+    font-weight:900;
+    text-decoration:none;
+}
+
+.navegacion nav{
+    display:flex;
+    flex-wrap:wrap;
+    gap:15px;
+}
+
+.navegacion nav a{
+    color:white;
+    text-decoration:none;
+    font-size:13px;
+    transition:.3s;
+}
+
+.navegacion nav a:hover{
+    color:#86efac;
+    transform:translateY(-3px);
+}
+
+#modo-oscuro,#menu-movil{
+    border:0;
+    background:#ffffff20;
+    color:white;
+    padding:10px;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+#menu-movil{display:none}
+
+.contenedor{
+    max-width:1350px;
+    margin:auto;
+    padding:25px;
+}
+
+.portada-nueva{
+    position:relative;
+    overflow:hidden;
+    min-height:580px;
+    background-image:
+    linear-gradient(120deg,#022c2299,#064e3bcc),
+    url('https://commons.wikimedia.org/wiki/Special:FilePath/Lake_Titicaca_Puno_Peru.jpg?width=1600');
+    background-size:cover;
+    background-position:center;
+}
+
+.hero-contenido{
+    position:relative;
+    z-index:5;
+    animation:entrada 1s ease both;
+}
+
+.hero h1{
+    text-shadow:0 5px 25px #0006;
+}
+
+.boton{
+    border:0;
+    cursor:pointer;
+    margin:5px;
+    transition:.3s;
+}
+
+.boton-borde{
+    background:transparent;
+    border:2px solid white;
+}
+
+.particula{
+    position:absolute;
+    font-size:40px;
+    opacity:.65;
+    pointer-events:none;
+    animation:flotar 5s ease-in-out infinite;
+}
+
+.p1{left:8%;top:15%}
+.p2{right:8%;top:20%;animation-delay:-2s}
+.p3{left:15%;bottom:15%;animation-delay:-3s}
+.p4{right:15%;bottom:20%;animation-delay:-1s}
+
+.ola{
+    position:absolute;
+    bottom:-65px;
+    left:-25%;
+    width:150%;
+    height:110px;
+    background:#ffffff25;
+    border-radius:45%;
+    animation:olas 7s ease-in-out infinite alternate;
+    pointer-events:none;
+}
+
+.ola2{
+    bottom:-80px;
+    animation-delay:-3s;
+    background:#ffffff35;
+}
+
+@keyframes olas{
+    to{transform:translateX(15%) rotate(5deg)}
+}
+
+@keyframes flotar{
+    0%,100%{transform:translateY(0) rotate(0)}
+    50%{transform:translateY(-18px) rotate(9deg)}
+}
+
+@keyframes entrada{
+    from{opacity:0;transform:translateY(25px)}
+    to{opacity:1;transform:translateY(0)}
+}
+
+.flotante{
+    display:inline-block;
+    font-size:45px;
+    animation:flotar 4s ease-in-out infinite;
+}
+
+.tarjeta{
+    transition:transform .35s,box-shadow .35s;
+}
+
+.tarjeta:hover{
+    transform:translateY(-10px);
+    box-shadow:0 15px 35px #064e3b25;
+}
+
+.tarjeta img{
+    transition:transform .5s;
+}
+
+.tarjeta:hover img{
+    transform:scale(1.035);
+}
+
+.buscador{
+    display:block;
+    width:100%;
+    max-width:650px;
+    padding:17px;
+    margin:25px auto;
+    border:1px solid #a7d8c7;
+    border-radius:30px;
+    font-size:16px;
+}
+
+.portada-interna{
+    background:linear-gradient(135deg,#064e3b,#0369a1);
+    padding:55px 20px;
+    text-align:center;
+    color:white;
+    border-radius:18px;
+    margin-bottom:30px;
+}
+
+.portada-interna h1{
+    color:white;
+    font-size:clamp(28px,5vw,45px);
+    font-weight:900;
+}
+
+details{
+    padding:15px;
+    background:#dff5eb;
+    border-radius:10px;
+    margin-top:15px;
+}
+
+summary{
+    cursor:pointer;
+    color:#065f46;
+    font-weight:bold;
+}
+
+.panel{
+    background:#f0fdf4;
+    border:1px solid #a7f3d0;
+    padding:25px;
+    border-radius:16px;
+    margin:25px 0;
+}
+
+.panel label{
+    display:block;
+    padding:10px 0;
+}
+
+.panel input[type=text],.panel textarea{
+    width:100%;
+    padding:12px;
+    border:1px solid #a7d8c7;
+    border-radius:8px;
+    font:inherit;
+}
+
+.panel input[type=checkbox],
+.panel input[type=radio]{
+    accent-color:#059669;
+}
+
+#resultado-quiz,#resultado-compromiso,#estado-contacto{
+    font-weight:bold;
+    color:#047857;
+    margin-top:15px;
+}
+
+.galeria img{cursor:zoom-in}
+
+#visor{
+    border:0;
+    background:#052e28;
+    border-radius:15px;
+    max-width:95vw;
+    padding:20px;
+}
+
+#visor::backdrop{background:#000b}
+
+#visor img{
+    display:block;
+    max-height:75vh;
+    max-width:85vw;
+    object-fit:contain;
+}
+
+#cerrar-visor{
+    display:block;
+    margin-left:auto;
+    margin-bottom:10px;
+    background:white;
+    border:0;
+    border-radius:50%;
+    padding:10px;
+    cursor:pointer;
+}
+
+#subir{
+    position:fixed;
+    right:25px;
+    bottom:25px;
+    width:48px;
+    height:48px;
+    border:0;
+    border-radius:50%;
+    background:#059669;
+    color:white;
+    font-size:25px;
+    cursor:pointer;
+    z-index:90;
+}
+
+#progreso{
+    position:fixed;
+    top:0;
+    left:0;
+    width:0;
+    height:4px;
+    background:#34d399;
+    z-index:200;
+}
+
+.footer-global{
+    background:#022c22;
+    color:white;
+    text-align:center;
+    padding:40px 20px;
+}
+
+.footer-global a{
+    color:#86efac;
+    margin:10px;
+}
+
+.creditos{
+    padding:25px;
+    background:white;
+    border-radius:15px;
+    margin:25px 0;
+}
+
+body.oscuro{
+    background:#081c22;
+    color:#e2e8f0;
+}
+
+.oscuro .tarjeta,
+.oscuro .estadisticas,
+.oscuro .pagina-interna,
+.oscuro .creditos,
+.oscuro .panel,
+.oscuro details{
+    background:#142f36;
+    color:#e2e8f0;
+}
+
+.oscuro h2,.oscuro h3,
+.oscuro summary,.oscuro .pagina-interna h1{
+    color:#86efac;
+}
+
+.oscuro .hero h2,
+.oscuro .portada-interna h1{
+    color:white;
+}
+
+.oscuro a:not(.boton){color:#86efac}
+
+.revelado{
+    animation:entrada .7s ease both;
+}
+
+@media(max-width:1050px){
+
+    #menu-movil{display:block}
+
+    .navegacion nav{
+        display:none;
+        width:100%;
+        flex-direction:column;
+        padding:15px;
+    }
+
+    .navegacion nav.abierto{display:flex}
+}
+
+@media(max-width:768px){
+
+    .contenedor{padding:12px}
+
+    .portada-nueva{min-height:460px}
+
+    .tarjetas{grid-template-columns:1fr}
+
+    .hero h1{font-size:38px}
+
+    .particula{font-size:25px}
+}
+
+@media(prefers-reduced-motion:reduce){
+    *,*::before,*::after{
+        animation:none!important;
+        transition:none!important;
+        scroll-behavior:auto!important;
+    }
+}

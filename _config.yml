@@ -1,0 +1,27 @@
+﻿title: Titicaca Verde
+description: Proyecto ambiental para la conservación del lago Titicaca.
+lang: es
+baseurl: ""
+url: ""
+
+theme: minima
+markdown: kramdown
+
+plugins:
+  - jekyll-feed
+
+header_pages:
+  - index.markdown
+  - biodiversidad.markdown
+  - contaminacion.markdown
+  - soluciones.markdown
+  - galeria.markdown
+  - noticias.markdown
+  - about.markdown
+  - contacto.markdown
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - vendor

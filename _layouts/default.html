@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ page.title }} | Titicaca Verde</title>
+    <link rel="stylesheet" href="{{ '/assets/css/estilos.css' | relative_url }}">
+    <link rel="stylesheet" href="{{ '/assets/css/moderno.css' | relative_url }}">
+</head>
+<body>
+
+<header class="navegacion">
+    <a class="marca" href="{{ '/' | relative_url }}">
+        🌿 TITICACA VERDE
+    </a>
+
+    <button id="menu-movil" aria-label="Abrir menú">☰</button>
+
+    <nav id="menu">
+        <a href="{{ '/' | relative_url }}">Inicio</a>
+        <a href="{{ '/biodiversidad/' | relative_url }}">Biodiversidad</a>
+        <a href="{{ '/contaminacion/' | relative_url }}">Contaminación</a>
+        <a href="{{ '/soluciones/' | relative_url }}">Soluciones</a>
+        <a href="{{ '/galeria/' | relative_url }}">Galería</a>
+        <a href="{{ '/noticias/' | relative_url }}">Noticias</a>
+        <a href="{{ '/participacion/' | relative_url }}">Participa</a>
+        <a href="{{ '/about/' | relative_url }}">Nosotros</a>
+        <a href="{{ '/contacto/' | relative_url }}">Contacto</a>
+    </nav>
+
+    <button id="modo-oscuro" aria-label="Cambiar tema">🌙</button>
+</header>
+
+<div id="progreso"></div>
+
+<main class="contenedor">
+    {{ content }}
+</main>
+
+<footer class="footer-global">
+    <h2>🌿 TITICACA VERDE</h2>
+    <p>Tecnología, naturaleza y conservación ambiental.</p>
+    <a href="{{ '/about/' | relative_url }}">Sobre el proyecto</a>
+    <a href="{{ '/participacion/' | relative_url }}">Participa</a>
+    <p>Puno, Perú | Proyecto académico 2026</p>
+</footer>
+
+<button id="subir" aria-label="Volver arriba">↑</button>
+
+<dialog id="visor">
+    <button id="cerrar-visor" aria-label="Cerrar fotografía">✕</button>
+    <img id="foto-ampliada" alt="Fotografía ampliada">
+</dialog>
+
+<script src="{{ '/assets/js/app.js' | relative_url }}"></script>
+</body>
+</html>

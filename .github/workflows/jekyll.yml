@@ -1,0 +1,28 @@
+﻿name: Verificar sitio Jekyll
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  verificar:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Ruby
+        uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.3'
+          bundler-cache: true
+
+      - name: Compilar sitio
+        run: bundle exec jekyll build
+
+      - name: Verificar pagina principal
+        run: test -f _site/index.html
