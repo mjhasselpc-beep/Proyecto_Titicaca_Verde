@@ -523,3 +523,155 @@ body:not(.oscuro) .tarjeta h3 {
 .footer-global a {
     color: #fde68a;
 }
+
+
+/* =========================================
+   MEJORA 02 - IDENTIDAD TIPOGRAFICA
+   PROYECTO TITICACA VERDE
+========================================= */
+
+:root {
+    --fuente-titulos: 'Montserrat', sans-serif;
+    --fuente-editorial: 'Playfair Display', Georgia, serif;
+    --fuente-textos: 'Poppins', sans-serif;
+}
+
+/* Tipografia general */
+body {
+    font-family: var(--fuente-textos);
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* Marca principal */
+.marca {
+    font-family: var(--fuente-titulos);
+    font-weight: 900;
+    letter-spacing: 1px;
+}
+
+/* Titulo principal de portada */
+.hero h1 {
+    font-family: var(--fuente-titulos);
+    font-size: clamp(36px, 7vw, 95px);
+    font-weight: 900;
+    letter-spacing: -0.045em;
+    line-height: 1.05;
+    overflow-wrap: break-word;
+}
+
+/* Frase principal */
+.hero h2 {
+    font-family: var(--fuente-editorial);
+    font-size: clamp(22px, 3vw, 40px);
+    font-weight: 600;
+    font-style: italic;
+    line-height: 1.4;
+}
+
+/* Descripcion de portada */
+.hero p {
+    font-family: var(--fuente-textos);
+    font-size: clamp(15px, 1.5vw, 18px);
+    font-weight: 400;
+    line-height: 1.9;
+}
+
+/* Etiquetas y subtitulos */
+.etiqueta,
+.subtitulo {
+    font-family: var(--fuente-titulos);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+/* Titulos generales */
+h1,
+h2,
+h3,
+h4 {
+    font-family: var(--fuente-titulos);
+}
+
+/* Titulos editoriales */
+.introduccion h2,
+.titulo-seccion {
+    font-family: var(--fuente-editorial);
+    font-size: clamp(28px, 4vw, 48px);
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+/* Titulos de tarjetas */
+.tarjeta h3 {
+    font-family: var(--fuente-titulos);
+    font-size: 22px;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+}
+
+/* Descripcion de tarjetas */
+.tarjeta p {
+    font-family: var(--fuente-textos);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* Numeros de las estadisticas */
+.estadisticas h2 {
+    font-family: var(--fuente-titulos);
+    font-weight: 900;
+    font-variant-numeric: tabular-nums;
+    letter-spacing: -2px;
+}
+
+/* Navegacion */
+.navegacion nav a {
+    font-family: var(--fuente-textos);
+    font-size: 13px;
+    font-weight: 500;
+}
+
+/* Botones y formularios */
+.boton,
+button,
+input,
+textarea,
+select {
+    font-family: var(--fuente-textos);
+}
+
+/* Pie de pagina */
+.footer-global h2 {
+    font-family: var(--fuente-titulos);
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+/* Adaptacion a celulares */
+@media (max-width: 768px) {
+
+    .hero h1 {
+        font-size: clamp(30px, 8vw, 48px);
+        letter-spacing: -1px;
+    }
+
+    .hero h2 {
+        font-size: 24px;
+    }
+
+    .hero p {
+        font-size: 14px;
+    }
+
+    .titulo-seccion,
+    .introduccion h2 {
+        font-size: 30px;
+    }
+
+    .etiqueta {
+        letter-spacing: 1px;
+    }
+}
