@@ -33,38 +33,100 @@ const reducido = window.matchMedia(
 ).matches;
 
 // ============================================
-// MENU MOVIL
+// MENU MOVIL RESPONSIVE
 // ============================================
 
 if ($('menu-movil') && $('menu')) {
 
-    $('menu-movil').setAttribute(
-        'aria-expanded', 'false'
-    );
+    const botonMenu = $('menu-movil');
+    const menu = $('menu');
 
-    $('menu-movil').onclick = () => {
+    botonMenu.setAttribute('aria-controls', 'menu');
 
-        const abierto = $('menu')
-            .classList.toggle('abierto');
+    function cambiarMenu(abierto) {
 
-        $('menu-movil').setAttribute(
+        menu.classList.toggle('abierto', abierto);
+
+        botonMenu.setAttribute(
             'aria-expanded', String(abierto)
         );
+
+        botonMenu.setAttribute(
+            'aria-label',
+            abierto ? 'Cerrar menú' : 'Abrir menú'
+        );
+
+        botonMenu.textContent = abierto ? '✕' : '☰';
+
+    }
+
+    cambiarMenu(false);
+
+    botonMenu.onclick = () => {
+
+        cambiarMenu(
+            !menu.classList.contains('abierto')
+        );
+
     };
 
-    $('menu').querySelectorAll('a').forEach(enlace => {
+    // Cerrar al seleccionar una página
+
+    menu.querySelectorAll('a').forEach(enlace => {
 
         enlace.addEventListener('click', () => {
 
-            $('menu').classList.remove('abierto');
+            cambiarMenu(false);
 
-            $('menu-movil').setAttribute(
-                'aria-expanded', 'false'
-            );
         });
-    });
-}
 
+    });
+
+    // Cerrar al pulsar fuera del menú
+
+    document.addEventListener('click', evento => {
+
+        if (
+            !menu.contains(evento.target) &&
+            !botonMenu.contains(evento.target)
+        ) {
+
+            cambiarMenu(false);
+
+        }
+
+    });
+
+    // Cerrar mediante la tecla Escape
+
+    document.addEventListener('keydown', evento => {
+
+        if (
+            evento.key === 'Escape' &&
+            menu.classList.contains('abierto')
+        ) {
+
+            cambiarMenu(false);
+
+            botonMenu.focus();
+
+        }
+
+    });
+
+    // Restablecer al regresar a escritorio
+
+    window.addEventListener('resize', () => {
+
+        if (window.innerWidth > 1200) {
+
+            cambiarMenu(false);
+
+        }
+
+    });
+
+}
 // ============================================
 // MODO OSCURO
 // ============================================
