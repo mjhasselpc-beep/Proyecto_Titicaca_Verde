@@ -1261,3 +1261,328 @@ body:not(.oscuro) .tarjeta:nth-child(3n+3) {
         transform: none;
     }
 }
+
+/* =========================================
+   COMMIT 06 - PORTADA EDITORIAL
+   TITICACA VERDE
+========================================= */
+
+.hero.portada-nueva.portada-editorial {
+    position: relative;
+    isolation: isolate;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    min-height: 680px;
+    padding: 100px 7%;
+    border-radius: 35px;
+    overflow: hidden;
+    box-sizing: border-box;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(3, 35, 19, .96) 0%,
+            rgba(6, 55, 29, .85) 35%,
+            rgba(15, 85, 45, .35) 75%,
+            rgba(5, 40, 20, .45) 100%
+        ),
+        url("https://commons.wikimedia.org/wiki/Special:FilePath/Lake_Titicaca_Puno_Peru.jpg?width=1600");
+
+    background-color: #14532d;
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+/* Atmosfera natural */
+
+.portada-atmosfera {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    z-index: -1;
+
+    background: radial-gradient(
+        ellipse at 85% 15%,
+        rgba(190, 242, 100, .22),
+        transparent 45%
+    );
+}
+
+/* Ubicacion superior */
+
+.portada-coordenadas {
+    position: absolute;
+    top: 30px;
+    right: 35px;
+    text-align: right;
+    font-family: "Montserrat", sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    color: #ffffff;
+}
+
+.portada-coordenadas span {
+    display: block;
+    margin-top: 6px;
+    color: #bef264;
+    font-size: 10px;
+}
+
+/* Contenido principal */
+
+.portada-editorial .hero-contenido {
+    position: relative;
+    z-index: 3;
+    width: 62%;
+    max-width: 750px;
+    margin: 0;
+    text-align: left;
+}
+
+.portada-editorial .etiqueta {
+    display: inline-block;
+    padding: 10px 18px;
+    border: 1px solid rgba(255,255,255,.35);
+    border-radius: 50px;
+    background: rgba(255,255,255,.10);
+    color: #d9f99d;
+    letter-spacing: 2px;
+    font-size: 11px;
+}
+
+.portada-linea {
+    width: 75px;
+    height: 4px;
+    margin: 25px 0;
+    border-radius: 10px;
+    background: linear-gradient(
+        90deg,
+        #ffffff,
+        #bef264
+    );
+}
+
+/* Titulos */
+
+.portada-editorial .hero-contenido h1 {
+    margin: 0;
+    font-family: "Montserrat", sans-serif;
+    font-size: clamp(48px, 7vw, 105px);
+    font-weight: 900;
+    line-height: .95;
+    letter-spacing: -3px;
+    color: #ffffff;
+    text-shadow: 0 8px 35px rgba(0,0,0,.2);
+}
+
+.portada-editorial .titulo-verde {
+    display: block;
+    color: #bef264;
+}
+
+.portada-editorial .hero-contenido h2 {
+    margin: 25px 0 15px;
+    max-width: 650px;
+    font-family: "Playfair Display", serif;
+    font-size: clamp(24px, 3vw, 40px);
+    font-weight: 600;
+    font-style: italic;
+    line-height: 1.3;
+    color: #ffffff;
+}
+
+.portada-editorial .hero-contenido p {
+    max-width: 560px;
+    margin: 0 0 30px;
+    font-family: "Poppins", sans-serif;
+    font-size: 16px;
+    line-height: 1.9;
+    color: #e5f5e9;
+}
+
+/* Botones */
+
+.portada-acciones {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 15px;
+}
+
+/* Tarjeta informativa */
+
+.portada-informacion {
+    position: absolute;
+    right: 5%;
+    bottom: 100px;
+    z-index: 3;
+
+    width: 27%;
+    max-width: 300px;
+    padding: 28px;
+    box-sizing: border-box;
+
+    border: 1px solid rgba(255,255,255,.35);
+    border-radius: 25px 25px 60px 25px;
+
+    background: rgba(5, 46, 22, .48);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+
+    box-shadow: 0 20px 60px rgba(0,0,0,.20);
+    text-align: left;
+    color: #ffffff;
+}
+
+.portada-indicador {
+    font-family: "Montserrat", sans-serif;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    color: #bef264;
+}
+
+.portada-altitud {
+    margin: 18px 0;
+    font-family: "Montserrat", sans-serif;
+    font-size: clamp(26px, 3vw, 43px);
+    font-weight: 800;
+    color: #ffffff;
+}
+
+.portada-altitud small {
+    display: block;
+    font-size: 12px;
+    font-weight: 500;
+    color: #d9f99d;
+}
+
+.portada-separador {
+    height: 1px;
+    margin: 20px 0;
+    background: rgba(255,255,255,.3);
+}
+
+.portada-informacion h3 {
+    font-family: "Playfair Display", serif;
+    font-size: 23px;
+    color: #ffffff;
+    margin: 0 0 12px;
+}
+
+.portada-informacion p {
+    font-size: 13px;
+    line-height: 1.8;
+    color: #e5f5e9;
+}
+
+.portada-ubicacion {
+    display: block;
+    margin-top: 18px;
+    font-size: 12px;
+    color: #bef264;
+}
+
+/* Indicador inferior */
+
+.portada-editorial a.portada-scroll {
+    position: absolute;
+    bottom: 28px;
+    left: 7%;
+    z-index: 4;
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 0;
+    background: transparent;
+    border: none;
+    box-shadow: none;
+    border-radius: 0;
+
+    color: #ffffff;
+    font-size: 10px;
+    letter-spacing: 3px;
+    text-decoration: none;
+}
+
+.portada-scroll span {
+    display: grid;
+    place-items: center;
+    width: 35px;
+    height: 35px;
+    border: 1px solid rgba(255,255,255,.5);
+    border-radius: 50%;
+    font-size: 18px;
+}
+
+/* Adaptacion para tablets */
+
+@media (max-width: 1000px) {
+
+    .hero.portada-nueva.portada-editorial {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 35px;
+        padding: 100px 7% 100px;
+    }
+
+    .portada-editorial .hero-contenido {
+        width: 100%;
+    }
+
+    .portada-informacion {
+        position: relative;
+        right: auto;
+        bottom: auto;
+        width: 100%;
+        max-width: 450px;
+    }
+}
+
+/* Adaptacion para celulares */
+
+@media (max-width: 600px) {
+
+    .hero.portada-nueva.portada-editorial {
+        padding: 85px 25px;
+        border-radius: 22px;
+    }
+
+    .portada-editorial .hero-contenido h1 {
+        font-size: clamp(34px, 11vw, 65px);
+        letter-spacing: -1px;
+    }
+
+    .portada-editorial .hero-contenido h2 {
+        font-size: 26px;
+    }
+
+    .portada-editorial .hero-contenido p {
+        font-size: 14px;
+    }
+
+    .portada-coordenadas {
+        right: 20px;
+        top: 22px;
+        font-size: 9px;
+    }
+
+    .portada-acciones {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .portada-informacion {
+        padding: 22px;
+    }
+
+    .portada-editorial .etiqueta {
+        font-size: 9px;
+        letter-spacing: 1px;
+    }
+}

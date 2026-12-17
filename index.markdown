@@ -4,28 +4,91 @@ title: Inicio
 permalink: /
 ---
 
-<section class="hero portada-nueva">
+<section class="hero portada-nueva portada-editorial">
+
+    <div class="portada-atmosfera"></div>
 
     <div class="particula p1">🍃</div>
     <div class="particula p2">🌿</div>
     <div class="particula p3">🍃</div>
     <div class="particula p4">💧</div>
 
+    <div class="portada-coordenadas">
+        PERÚ · BOLIVIA
+        <span>ALTIPLANO ANDINO</span>
+    </div>
+
     <div class="hero-contenido">
 
-        <span class="etiqueta">NATURALEZA · VIDA · FUTURO</span>
+        <span class="etiqueta">
+            NATURALEZA · VIDA · FUTURO
+        </span>
 
-        <h1>TITICACA VERDE</h1>
+        <div class="portada-linea"></div>
 
-        <h2>El futuro de nuestro lago comienza contigo</h2>
+        <h1>
+            TITICACA
+            <span class="titulo-verde">VERDE</span>
+        </h1>
 
-        <p>Descubre nuestra biodiversidad, conoce los desafíos ambientales y participa en la conservación del lago Titicaca.</p>
+        <h2>
+            El futuro de nuestro lago
+            comienza contigo.
+        </h2>
 
-        <a class="boton" href="#explorar">Explorar proyecto ↓</a>
+        <p>
+            Descubre nuestra biodiversidad,
+            conoce los desafíos ambientales
+            y forma parte del cambio que
+            nuestro lago necesita.
+        </p>
 
-        <a class="boton boton-borde" href="{{ '/participacion/' | relative_url }}">Quiero participar</a>
+        <div class="portada-acciones">
+
+            <a class="boton" href="#explorar">
+                Explorar proyecto ↓
+            </a>
+
+            <a class="boton boton-borde"
+               href="{{ '/participacion/' | relative_url }}">
+                Quiero participar
+            </a>
+
+        </div>
 
     </div>
+
+    <aside class="portada-informacion">
+
+        <span class="portada-indicador">
+            ● PATRIMONIO NATURAL
+        </span>
+
+        <div class="portada-altitud">
+            3,812 <small>m s. n. m.</small>
+        </div>
+
+        <div class="portada-separador"></div>
+
+        <h3>Un tesoro de los Andes</h3>
+
+        <p>
+            Un lago que conecta culturas,
+            comunidades y ecosistemas.
+            Protegerlo es responsabilidad
+            de todos.
+        </p>
+
+        <span class="portada-ubicacion">
+            📍 Puno · Perú
+        </span>
+
+    </aside>
+
+    <a href="#explorar" class="portada-scroll">
+        <span>↓</span>
+        DESCUBRE MÁS
+    </a>
 
     <div class="ola ola1"></div>
     <div class="ola ola2"></div>
@@ -130,3 +193,4 @@ permalink: /
     <p>Imágenes externas de Wikimedia Commons.</p>
     <a href="{{ '/galeria/' | relative_url }}">Consultar fuentes y licencias</a>
 </section>
+
