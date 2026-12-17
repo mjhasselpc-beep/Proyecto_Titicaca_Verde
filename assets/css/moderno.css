@@ -917,3 +917,170 @@ body.oscuro .navegacion {
         transform: none;
     }
 }
+
+
+/* =========================================
+   AJUSTE DE COLORES - ESTILO NATURAL VERDE
+   PROYECTO TITICACA VERDE
+========================================= */
+
+:root {
+    --verde-oscuro: #052e16;
+    --verde: #15803d;
+    --verde-claro: #4ade80;
+    --turquesa: #166534;
+    --dorado: #bef264;
+}
+
+/* Fondo general en modo claro */
+body:not(.oscuro) {
+    background: linear-gradient(
+        135deg,
+        #dcfce7,
+        #f0fdf4,
+        #ecfccb
+    );
+    color: #14532d;
+}
+
+/* Fondo general en modo oscuro */
+body.oscuro {
+    background: linear-gradient(
+        135deg,
+        #061910,
+        #0a2418,
+        #102d1c
+    );
+}
+
+/* Menu flotante en modo claro */
+header.navegacion {
+    background: linear-gradient(
+        120deg,
+        rgba(5, 46, 22, 0.94),
+        rgba(22, 101, 52, 0.90),
+        rgba(21, 128, 61, 0.85)
+    );
+    border: 1px solid rgba(134, 239, 172, 0.35);
+}
+
+/* Menu flotante en modo oscuro */
+body.oscuro header.navegacion {
+    background: linear-gradient(
+        120deg,
+        rgba(5, 25, 15, 0.94),
+        rgba(20, 65, 35, 0.90),
+        rgba(22, 83, 45, 0.85)
+    );
+    border: 1px solid rgba(134, 239, 172, 0.25);
+}
+
+/* Portada con degradado verde */
+.hero.portada-nueva {
+    background-image:
+        linear-gradient(
+            125deg,
+            rgba(5, 46, 22, 0.82),
+            rgba(20, 83, 45, 0.65),
+            rgba(21, 128, 61, 0.48)
+        ),
+        url('https://commons.wikimedia.org/wiki/Special:FilePath/Lake_Titicaca_Puno_Peru.jpg?width=1600');
+
+    background-color: #14532d;
+    background-size: cover;
+    background-position: center;
+}
+
+/* Titulo principal */
+.hero h1 {
+    color: #ffffff;
+    text-shadow: 0 5px 25px rgba(0, 0, 0, 0.30);
+}
+
+/* Frase principal */
+.hero h2 {
+    color: #d9f99d;
+}
+
+/* Etiqueta de portada */
+.hero .etiqueta {
+    background: rgba(134, 239, 172, 0.12);
+    border-color: #86efac;
+    color: #ffffff;
+}
+
+/* Enlaces del menu */
+.navegacion nav a:hover,
+body.oscuro .navegacion nav a:hover {
+    color: #bef264;
+    background: rgba(134, 239, 172, 0.12);
+}
+
+/* Linea animada del menu */
+.navegacion nav a::after {
+    background: linear-gradient(
+        90deg,
+        #4ade80,
+        #bef264
+    );
+}
+
+/* Estadisticas */
+body:not(.oscuro) .estadisticas,
+body.oscuro .estadisticas {
+    background: linear-gradient(
+        135deg,
+        #052e16,
+        #14532d,
+        #166534
+    );
+    color: #ffffff;
+}
+
+body .estadisticas h2 {
+    color: #bef264;
+}
+
+/* Titulos de secciones */
+body:not(.oscuro) .titulo-seccion,
+body:not(.oscuro) .introduccion h2,
+body:not(.oscuro) .tarjeta h3 {
+    color: #166534;
+}
+
+/* Bordes de las tarjetas */
+body:not(.oscuro) .tarjeta {
+    border-top-color: #16a34a;
+}
+
+body:not(.oscuro) .tarjeta:nth-child(3n+2) {
+    border-top-color: #4ade80;
+}
+
+body:not(.oscuro) .tarjeta:nth-child(3n+3) {
+    border-top-color: #84cc16;
+}
+
+/* Barra de progreso */
+#progreso {
+    background: linear-gradient(
+        90deg,
+        #15803d,
+        #4ade80,
+        #bef264
+    );
+}
+
+/* Pie de pagina */
+.footer-global {
+    background: linear-gradient(
+        135deg,
+        #052e16,
+        #14532d,
+        #166534
+    );
+}
+
+.footer-global a {
+    color: #bef264;
+}
