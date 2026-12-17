@@ -2022,3 +2022,211 @@ body:not(.oscuro) .tarjeta:nth-child(3n+3) {
         transform: none !important;
     }
 }
+/* =========================================
+   COMMIT 09 - ESTADISTICAS DINAMICAS
+   TITICACA VERDE
+========================================= */
+
+.estadisticas.estadisticas-modernas {
+    position: relative;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0;
+    padding: 55px 5%;
+    margin: 45px 0;
+    border-radius: 35px;
+    overflow: hidden;
+
+    background: linear-gradient(
+        135deg,
+        #052e16,
+        #14532d,
+        #166534
+    );
+
+    color: white;
+
+    box-shadow:
+        0 20px 45px rgba(5, 46, 22, .18);
+}
+
+/* Encabezado */
+
+.estadisticas-modernas .estadisticas-cabecera {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding: 0 0 45px;
+    background: transparent;
+    border: none;
+    box-shadow: none;
+}
+
+.estadisticas-cabecera > span {
+    font-family: "Montserrat", sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    color: #bef264;
+}
+
+.estadisticas-modernas .estadisticas-cabecera h2 {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(28px, 4vw, 48px);
+    color: white;
+    margin: 15px 0;
+}
+
+.estadisticas-modernas .estadisticas-cabecera p {
+    font-family: "Poppins", sans-serif;
+    font-size: 14px;
+    color: #dcfce7;
+}
+
+/* Datos individuales */
+
+.estadisticas-modernas .estadistica-dato {
+    position: relative;
+    padding: 25px 15px;
+    min-width: 0;
+    text-align: center;
+
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+
+    transition: transform .4s ease;
+}
+
+.estadisticas-modernas .estadistica-dato
++ .estadistica-dato {
+    border-left: 1px solid rgba(255,255,255,.2);
+}
+
+.estadisticas-modernas .estadistica-dato:hover {
+    transform: translateY(-8px);
+}
+
+/* Iconos */
+
+.estadistica-icono {
+    display: block;
+    font-size: 45px;
+    margin-bottom: 20px;
+    filter: drop-shadow(
+        0 8px 15px rgba(0,0,0,.2)
+    );
+}
+
+/* Categorias */
+
+.estadistica-categoria {
+    display: block;
+    font-family: "Montserrat", sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    color: #bef264;
+}
+
+/* Numeros */
+
+.estadisticas-modernas .estadistica-dato h2 {
+    margin: 20px 0 10px;
+    font-family: "Montserrat", sans-serif;
+    font-size: clamp(28px, 4vw, 58px);
+    font-weight: 900;
+    font-variant-numeric: tabular-nums;
+    line-height: 1.2;
+    color: white;
+}
+
+.estadistica-dato h2 small {
+    font-size: 16px;
+    color: #bef264;
+    font-weight: 600;
+}
+
+.estadisticas-modernas .estadistica-dato p {
+    font-family: "Poppins", sans-serif;
+    font-size: 13px;
+    color: #dcfce7;
+}
+
+/* Lineas luminosas */
+
+.estadistica-linea {
+    display: block;
+    width: 45px;
+    height: 3px;
+    margin: 25px auto 0;
+    border-radius: 10px;
+
+    background: linear-gradient(
+        90deg,
+        white,
+        #bef264
+    );
+
+    transition: width .4s ease;
+}
+
+.estadistica-dato:hover .estadistica-linea {
+    width: 85px;
+}
+
+/* Aparicion de las estadisticas */
+
+.estadisticas-modernas.revelado .estadistica-dato {
+    animation: entradaPortada .9s ease-out both;
+}
+
+.estadisticas-modernas.revelado
+.estadistica-dato:nth-child(3) {
+    animation-delay: .15s;
+}
+
+.estadisticas-modernas.revelado
+.estadistica-dato:nth-child(4) {
+    animation-delay: .3s;
+}
+
+/* Adaptacion a celulares */
+
+@media (max-width: 700px) {
+
+    .estadisticas.estadisticas-modernas {
+        grid-template-columns: 1fr;
+        padding: 35px 20px;
+        border-radius: 25px;
+    }
+
+    .estadisticas-modernas .estadistica-dato
+    + .estadistica-dato {
+        border-left: none;
+        border-top: 1px solid rgba(255,255,255,.2);
+    }
+
+    .estadisticas-modernas .estadistica-dato {
+        padding: 30px 10px;
+    }
+
+    .estadisticas-modernas .estadistica-dato h2 {
+        font-size: 45px;
+    }
+}
+
+/* Accesibilidad */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .estadisticas-modernas .estadistica-dato {
+        animation: none !important;
+        transition: none !important;
+        transform: none !important;
+    }
+
+    .estadistica-linea {
+        transition: none !important;
+    }
+}

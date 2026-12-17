@@ -94,12 +94,75 @@ permalink: /
     <div class="ola ola2"></div>
 
 </section>
+<section class="estadisticas estadisticas-modernas">
 
-<section class="estadisticas">
-    <div>
-        <h2><span data-contador="3812">3812</span> m</h2>
-        <p>Altitud aproximada</p>
+    <div class="estadisticas-cabecera">
+
+        <span>CONOCE NUESTRO PATRIMONIO</span>
+
+        <h2>El Titicaca en cifras</h2>
+
+        <p>Una maravilla natural del altiplano andino.</p>
+
     </div>
+
+    <div class="estadistica-dato">
+
+        <span class="estadistica-icono">⛰️</span>
+
+        <span class="estadistica-categoria">
+            ALTITUD
+        </span>
+
+        <h2>
+            <span data-contador="3812">3812</span>
+            <small>m</small>
+        </h2>
+
+        <p>Sobre el nivel del mar</p>
+
+        <span class="estadistica-linea"></span>
+
+    </div>
+
+    <div class="estadistica-dato">
+
+        <span class="estadistica-icono">🌊</span>
+
+        <span class="estadistica-categoria">
+            SUPERFICIE
+        </span>
+
+        <h2>
+            <span data-contador="8372">8372</span>
+            <small>km²</small>
+        </h2>
+
+        <p>Superficie aproximada</p>
+
+        <span class="estadistica-linea"></span>
+
+    </div>
+
+    <div class="estadistica-dato">
+
+        <span class="estadistica-icono">🌎</span>
+
+        <span class="estadistica-categoria">
+            TERRITORIO
+        </span>
+
+        <h2>
+            <span data-contador="2">2</span>
+        </h2>
+
+        <p>Países: Perú y Bolivia</p>
+
+        <span class="estadistica-linea"></span>
+
+    </div>
+
+</section>
 
     <div>
         <h2><span data-contador="8372">8372</span> km²</h2>
