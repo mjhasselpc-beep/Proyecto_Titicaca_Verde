@@ -2630,3 +2630,659 @@ body.oscuro .explorar-busqueda > span {
         transform: none !important;
     }
 }
+/* ============================================
+   COMMIT 13 - BIODIVERSIDAD EDITORIAL
+   TITICACA VERDE
+============================================ */
+
+.bio-pagina {
+    width: 100%;
+    min-width: 0;
+}
+
+/* PORTADA PRINCIPAL */
+
+.bio-portada {
+    position: relative;
+    isolation: isolate;
+    display: flex;
+    align-items: center;
+    min-height: 650px;
+    padding: 80px 7%;
+    box-sizing: border-box;
+    overflow: hidden;
+    border-radius: 30px;
+    background: #052e16;
+    color: white;
+}
+
+.bio-portada-fondo {
+    position: absolute;
+    inset: 0;
+    z-index: -3;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(2,25,14,.97),
+            rgba(5,46,22,.75),
+            rgba(5,46,22,.25)
+        ),
+        url("https://commons.wikimedia.org/wiki/Special:FilePath/Totoral_a_la_orilla_del_lago_Titicaca.jpg?width=1600");
+
+    background-size: cover;
+    background-position: center;
+
+    animation: bioPaisaje 18s ease-in-out infinite alternate;
+}
+
+@keyframes bioPaisaje {
+    from {
+        transform: scale(1);
+    }
+    to {
+        transform: scale(1.08);
+    }
+}
+
+.bio-portada-contenido {
+    position: relative;
+    z-index: 2;
+    max-width: 100%;
+    animation: bioEntrada 1s ease both;
+}
+
+.bio-etiqueta {
+    display: inline-block;
+    font-family: "Montserrat", sans-serif;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    line-height: 1.8;
+    color: #15803d;
+}
+
+.bio-portada .bio-etiqueta {
+    color: #bef264;
+}
+
+.bio-linea {
+    width: 90px;
+    height: 4px;
+    margin: 25px 0;
+    border-radius: 20px;
+    background: linear-gradient(
+        90deg,
+        white,
+        #bef264
+    );
+}
+
+.bio-portada h1 {
+    margin: 20px 0;
+    font-family: "Montserrat", sans-serif;
+    font-size: clamp(30px, 6.5vw, 100px);
+    font-weight: 900;
+    line-height: 1.05;
+    letter-spacing: -3px;
+    overflow-wrap: anywhere;
+    color: white;
+}
+
+.bio-portada h1 span {
+    color: #bef264;
+}
+
+.bio-portada h2 {
+    margin: 25px 0;
+    font-family: "Playfair Display", serif;
+    font-size: clamp(28px, 4vw, 52px);
+    font-style: italic;
+    font-weight: 600;
+    color: white;
+}
+
+.bio-portada p {
+    max-width: 620px;
+    margin-bottom: 35px;
+    font-family: "Poppins", sans-serif;
+    font-size: 16px;
+    line-height: 1.9;
+    color: #e4f5e9;
+}
+
+.bio-portada .boton {
+    display: inline-flex;
+    padding: 15px 28px;
+    border-radius: 40px;
+    background: linear-gradient(
+        120deg,
+        #16a34a,
+        #86efac
+    );
+    color: #052e16;
+    font-weight: 700;
+}
+
+.bio-palabra-fondo {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    z-index: -1;
+    white-space: nowrap;
+    font-family: "Montserrat", sans-serif;
+    font-size: clamp(120px, 22vw, 350px);
+    font-weight: 900;
+    color: rgba(255,255,255,.045);
+    pointer-events: none;
+    animation: bioTexto 15s ease-in-out infinite alternate;
+}
+
+@keyframes bioTexto {
+    from {
+        transform: translateX(-5%);
+    }
+    to {
+        transform: translateX(10%);
+    }
+}
+
+@keyframes bioEntrada {
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.bio-portada-pie {
+    position: absolute;
+    bottom: 25px;
+    left: 7%;
+    right: 7%;
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    font-family: "Montserrat", sans-serif;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    color: #bef264;
+}
+
+/* INTRODUCCION */
+
+.bio-introduccion {
+    max-width: 1100px;
+    margin: 90px auto;
+    padding: 20px;
+    text-align: center;
+}
+
+.bio-introduccion h2,
+.bio-cabecera h2 {
+    font-family: "Montserrat", sans-serif;
+    font-size: clamp(30px, 4vw, 58px);
+    font-weight: 900;
+    line-height: 1.2;
+    margin: 25px 0;
+}
+
+.bio-introduccion h2 em {
+    font-family: "Playfair Display", serif;
+    font-weight: 600;
+    color: #15803d;
+}
+
+.bio-introduccion p,
+.bio-cabecera p {
+    max-width: 850px;
+    margin: 20px auto;
+    font-size: 15px;
+    line-height: 2;
+}
+
+/* INDICADORES SIN TARJETAS */
+
+.bio-indicadores {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0,1fr));
+    margin-top: 55px;
+}
+
+.bio-indicadores > div {
+    padding: 25px 15px;
+    border-right: 1px solid rgba(22,163,74,.25);
+}
+
+.bio-indicadores > div:last-child {
+    border-right: none;
+}
+
+.bio-indicadores span {
+    display: block;
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.bio-indicadores strong {
+    display: block;
+    font-family: "Montserrat", sans-serif;
+    font-size: 24px;
+    font-weight: 800;
+}
+
+.bio-indicadores small {
+    display: block;
+    margin-top: 10px;
+    font-size: 12px;
+}
+
+/* SECCION DE ESPECIES */
+
+.bio-especies {
+    padding: 35px 0 60px;
+    scroll-margin-top: 130px;
+}
+
+.bio-cabecera {
+    text-align: center;
+    margin-bottom: 65px;
+}
+
+/* COMPOSICION EDITORIAL */
+
+.bio-pagina .bio-especie.tarjeta {
+    display: grid;
+    grid-template-columns:
+        minmax(0,1fr)
+        minmax(0,1fr);
+
+    align-items: center;
+    gap: clamp(25px, 5vw, 80px);
+    margin: 0 0 80px;
+    padding: 0 0 60px;
+
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid rgba(22,163,74,.2);
+    border-radius: 0;
+    box-shadow: none;
+    overflow: visible;
+}
+
+.bio-pagina .bio-especie.tarjeta:hover {
+    transform: none;
+    box-shadow: none;
+}
+
+/* INVERTIR FOTOGRAFIA Y TEXTO */
+
+.bio-invertida .bio-fotografia {
+    grid-column: 2;
+    grid-row: 1;
+}
+
+.bio-invertida .bio-especie-texto {
+    grid-column: 1;
+    grid-row: 1;
+}
+
+/* FOTOGRAFIAS */
+
+.bio-fotografia {
+    position: relative;
+    isolation: isolate;
+    min-height: 400px;
+    margin: 0;
+    overflow: hidden;
+    border-radius: 30px 30px 100px 30px;
+    background: #14532d;
+}
+
+.bio-invertida .bio-fotografia {
+    border-radius: 30px 30px 30px 100px;
+}
+
+.bio-pagina .bio-fotografia img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 0;
+    transition: transform .8s ease;
+}
+
+.bio-fotografia:hover img {
+    transform: scale(1.08);
+}
+
+.bio-fotografia::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        0deg,
+        rgba(2,25,14,.85),
+        transparent 55%
+    );
+    pointer-events: none;
+}
+
+.bio-numero {
+    position: absolute;
+    top: 22px;
+    left: 22px;
+    z-index: 2;
+    padding: 12px 18px;
+    border: 1px solid rgba(255,255,255,.5);
+    border-radius: 50px;
+    background: rgba(0,0,0,.25);
+    backdrop-filter: blur(10px);
+    font-family: "Montserrat", sans-serif;
+    font-weight: 800;
+    color: white;
+}
+
+.bio-fotografia figcaption {
+    position: absolute;
+    bottom: 25px;
+    left: 25px;
+    right: 30px;
+    z-index: 2;
+    font-size: 12px;
+    color: white;
+}
+
+/* TEXTOS DE ESPECIES */
+
+.bio-especie-texto {
+    min-width: 0;
+    padding: 15px 0;
+}
+
+.bio-pagina .bio-especie-texto h3 {
+    margin: 18px 0;
+    font-family: "Playfair Display", serif;
+    font-size: clamp(32px, 4vw, 62px);
+    font-weight: 700;
+    line-height: 1.15;
+}
+
+.bio-cientifico {
+    display: block;
+    margin-bottom: 25px;
+    font-family: "Playfair Display", serif;
+    font-size: 21px;
+    font-style: italic;
+    color: #15803d;
+}
+
+.bio-pagina .bio-especie-texto p {
+    margin: 15px 0 25px;
+    font-family: "Poppins", sans-serif;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+/* INFORMACION DESPLEGABLE */
+
+.bio-detalles {
+    margin-top: 25px;
+    padding: 15px 0;
+    border-top: 1px solid rgba(22,163,74,.3);
+    border-bottom: 1px solid rgba(22,163,74,.3);
+    background: transparent;
+}
+
+.bio-detalles summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 10px 0;
+    font-family: "Montserrat", sans-serif;
+    font-size: 13px;
+    font-weight: 800;
+    color: #15803d;
+    cursor: pointer;
+    list-style: none;
+}
+
+.bio-detalles summary::-webkit-details-marker {
+    display: none;
+}
+
+.bio-detalles summary::after {
+    content: "+";
+    font-size: 25px;
+    transition: transform .3s ease;
+}
+
+.bio-detalles[open] summary::after {
+    transform: rotate(45deg);
+}
+
+.bio-detalles[open] p {
+    animation: bioEntrada .4s ease both;
+}
+
+/* CONSERVACION */
+
+.bio-pagina .bio-conservacion {
+    position: relative;
+    padding: 80px 7%;
+    overflow: hidden;
+    border-radius: 35px;
+    background: linear-gradient(
+        120deg,
+        #052e16,
+        #14532d,
+        #166534
+    );
+    text-align: center;
+    color: white;
+}
+
+.bio-conservacion .bio-etiqueta {
+    color: #bef264;
+}
+
+.bio-pagina .bio-conservacion h2 {
+    max-width: 850px;
+    margin: 25px auto;
+    font-family: "Playfair Display", serif;
+    font-size: clamp(30px, 4vw, 55px);
+    line-height: 1.2;
+    color: white;
+}
+
+.bio-pagina .bio-conservacion p {
+    max-width: 650px;
+    margin: 25px auto;
+    color: #e0f2e5;
+    line-height: 1.9;
+}
+
+.bio-acciones {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 35px;
+}
+
+.bio-acciones .boton {
+    display: inline-flex;
+    padding: 15px 25px;
+    border-radius: 40px;
+    background: #bef264;
+    color: #052e16;
+    font-weight: 700;
+}
+
+.bio-acciones .bio-boton-secundario {
+    background: transparent;
+    border: 1px solid rgba(255,255,255,.5);
+    color: white;
+}
+
+/* CREDITOS */
+
+.bio-creditos {
+    margin: 50px 0;
+    padding: 25px 0;
+    border-top: 1px solid rgba(22,163,74,.2);
+    font-size: 12px;
+}
+
+.bio-creditos h3 {
+    font-size: 17px;
+}
+
+.bio-creditos a {
+    text-decoration: underline;
+    overflow-wrap: anywhere;
+}
+
+/* MODO OSCURO */
+
+body.oscuro .bio-etiqueta,
+body.oscuro .bio-cientifico,
+body.oscuro .bio-detalles summary,
+body.oscuro .bio-introduccion h2 em {
+    color: #bef264;
+}
+
+body.oscuro .bio-pagina .bio-especie.tarjeta {
+    background: transparent;
+    box-shadow: none;
+}
+
+/* TABLETAS Y CELULARES */
+
+@media (max-width: 850px) {
+
+    .bio-portada {
+        min-height: 550px;
+        padding: 65px 6%;
+    }
+
+    .bio-pagina .bio-especie.tarjeta {
+        grid-template-columns: minmax(0,1fr);
+        gap: 25px;
+        margin-bottom: 45px;
+        padding-bottom: 35px;
+    }
+
+    .bio-invertida .bio-fotografia,
+    .bio-invertida .bio-especie-texto {
+        grid-column: auto;
+        grid-row: auto;
+    }
+
+    .bio-fotografia {
+        min-height: 350px;
+    }
+}
+
+@media (max-width: 550px) {
+
+    .bio-portada {
+        min-height: 540px;
+        border-radius: 20px;
+    }
+
+    .bio-portada h1 {
+        font-size: clamp(25px, 7vw, 40px);
+        letter-spacing: -1px;
+    }
+
+    .bio-portada h2 {
+        font-size: 30px;
+    }
+
+    .bio-portada p {
+        font-size: 13px;
+    }
+
+    .bio-portada-pie {
+        font-size: 8px;
+        letter-spacing: 1px;
+    }
+
+    .bio-introduccion {
+        margin: 45px auto;
+        padding: 10px;
+    }
+
+    .bio-indicadores {
+        grid-template-columns: 1fr;
+    }
+
+    .bio-indicadores > div {
+        border-right: none;
+        border-bottom: 1px solid rgba(22,163,74,.2);
+    }
+
+    .bio-fotografia {
+        min-height: 280px;
+        border-radius: 20px 20px 60px 20px;
+    }
+
+    .bio-invertida .bio-fotografia {
+        border-radius: 20px 20px 20px 60px;
+    }
+
+    .bio-pagina .bio-conservacion {
+        padding: 50px 20px;
+    }
+}
+
+/* ACCESIBILIDAD */
+
+.bio-pagina a:focus-visible,
+.bio-detalles summary:focus-visible {
+    outline: 3px solid #86efac;
+    outline-offset: 5px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .bio-pagina *,
+    .bio-pagina *::before,
+    .bio-pagina *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+}
+
+/* Ajuste visual de informacion desplegable */
+
+.bio-pagina .bio-detalles,
+body.oscuro .bio-pagina .bio-detalles {
+    background: transparent;
+    border: none;
+    border-top: 1px solid rgba(74, 222, 128, .35);
+    border-bottom: 1px solid rgba(74, 222, 128, .35);
+    border-radius: 0;
+    padding: 15px 0;
+    box-shadow: none;
+}
+
+.bio-pagina .bio-detalles summary {
+    padding: 15px 10px;
+    transition: background .3s ease;
+}
+
+.bio-pagina .bio-detalles summary:hover {
+    background: rgba(74, 222, 128, .08);
+}
+
+.bio-pagina .bio-detalles[open] {
+    background: rgba(74, 222, 128, .04);
+}
