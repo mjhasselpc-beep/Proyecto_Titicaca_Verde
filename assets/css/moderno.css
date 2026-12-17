@@ -379,3 +379,147 @@ body.oscuro{
         scroll-behavior:auto!important;
     }
 }
+
+
+
+/* =========================================
+   MEJORA 01 - NUEVA IDENTIDAD VISUAL
+   PROYECTO TITICACA VERDE
+========================================= */
+
+:root {
+    --verde-oscuro: #064e3b;
+    --verde: #0d9488;
+    --verde-claro: #84cc16;
+    --azul: #0284c7;
+    --turquesa: #0d9488;
+    --dorado: #fbbf24;
+    --fondo: #ecfeff;
+    --texto: #134e4a;
+}
+
+/* Fondo general */
+body:not(.oscuro) {
+    background:
+        radial-gradient(at 0% 0%, #bbf7d0, transparent 50%),
+        radial-gradient(at 100% 40%, #bae6fd, transparent 50%),
+        radial-gradient(at 0% 100%, #fef3c7, transparent 50%),
+        #f0fdfa;
+    color: var(--texto);
+}
+
+/* Navegacion */
+.navegacion {
+    background: linear-gradient(
+        100deg,
+        #064e3b,
+        #0f766e,
+        #075985
+    );
+}
+
+.navegacion nav a:hover {
+    color: #fde68a;
+}
+
+/* Portada principal */
+.hero.portada-nueva {
+    background-image:
+        linear-gradient(
+            120deg,
+            #064e3be6,
+            #0369a1b3,
+            #0f766ecc
+        ),
+        url('https://commons.wikimedia.org/wiki/Special:FilePath/Lake_Titicaca_Puno_Peru.jpg?width=1600');
+    background-color: #0369a1;
+    background-size: cover;
+    background-position: center;
+}
+
+/* Titulo de la portada */
+.hero h1 {
+    color: #ffffff;
+    text-shadow: 0 5px 25px #0005;
+}
+
+.hero h2 {
+    color: #fde68a;
+}
+
+/* Etiqueta superior */
+.hero .etiqueta {
+    color: #ffffff;
+    background: #ffffff20;
+    border-color: #a7f3d0;
+}
+
+/* Estadisticas */
+body:not(.oscuro) .estadisticas {
+    background: linear-gradient(
+        120deg,
+        #064e3b,
+        #0f766e,
+        #075985
+    );
+    color: white;
+}
+
+body:not(.oscuro) .estadisticas h2 {
+    color: #fde68a;
+}
+
+body:not(.oscuro) .estadisticas p {
+    color: #ffffff;
+}
+
+/* Titulos de secciones */
+body:not(.oscuro) .titulo-seccion {
+    color: #075985;
+}
+
+body:not(.oscuro) .introduccion h2 {
+    color: #0f766e;
+}
+
+/* Tarjetas */
+body:not(.oscuro) .tarjeta {
+    background: #ffffff;
+    border-top: 5px solid #0d9488;
+}
+
+body:not(.oscuro) .tarjeta:nth-child(3n+2) {
+    border-top-color: #0284c7;
+}
+
+body:not(.oscuro) .tarjeta:nth-child(3n+3) {
+    border-top-color: #ca8a04;
+}
+
+body:not(.oscuro) .tarjeta h3 {
+    color: #075985;
+}
+
+/* Barra de progreso */
+#progreso {
+    background: linear-gradient(
+        90deg,
+        #84cc16,
+        #0ea5e9,
+        #fbbf24
+    );
+}
+
+/* Pie de pagina */
+.footer-global {
+    background: linear-gradient(
+        120deg,
+        #022c22,
+        #134e4a,
+        #0c4a6e
+    );
+}
+
+.footer-global a {
+    color: #fde68a;
+}
