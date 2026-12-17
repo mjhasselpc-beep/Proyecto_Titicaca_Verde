@@ -675,3 +675,245 @@ select {
         letter-spacing: 1px;
     }
 }
+
+
+/* =========================================
+   MEJORA 03 - MENU FLOTANTE MODERNO
+   PROYECTO TITICACA VERDE
+========================================= */
+
+/* Contenedor principal del menu */
+.navegacion {
+    position: sticky;
+    top: 12px;
+    z-index: 1000;
+
+    width: calc(100% - 32px);
+    max-width: 1600px;
+    box-sizing: border-box;
+    margin: 12px auto 20px;
+    padding: 16px 22px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+
+    background: rgba(6, 78, 59, 0.88);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 22px;
+
+    box-shadow:
+        0 12px 35px rgba(6, 78, 59, 0.22),
+        inset 0 1px 0 rgba(255, 255, 255, 0.15);
+
+    transition:
+        background 0.35s ease,
+        box-shadow 0.35s ease;
+}
+
+/* Efecto al pasar sobre el menu */
+.navegacion:hover {
+    background: rgba(6, 78, 59, 0.96);
+    box-shadow: 0 15px 40px rgba(6, 78, 59, 0.30);
+}
+
+/* Marca del proyecto */
+.navegacion .marca {
+    color: #ffffff;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 900;
+    font-size: 17px;
+    letter-spacing: 0.5px;
+    text-decoration: none;
+    white-space: nowrap;
+
+    transition:
+        color 0.3s ease,
+        transform 0.3s ease;
+}
+
+.navegacion .marca:hover {
+    color: #bef264;
+    transform: scale(1.04);
+}
+
+/* Distribucion de los enlaces */
+.navegacion nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 5px;
+}
+
+/* Enlaces del menu */
+.navegacion nav a {
+    position: relative;
+    display: inline-block;
+    padding: 10px 9px;
+
+    color: #ffffff;
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    font-weight: 500;
+    text-decoration: none;
+
+    border-radius: 10px;
+
+    transition:
+        color 0.3s ease,
+        background 0.3s ease,
+        transform 0.3s ease;
+}
+
+/* Linea animada */
+.navegacion nav a::after {
+    content: "";
+    position: absolute;
+    bottom: 4px;
+    left: 50%;
+
+    width: 0;
+    height: 2px;
+
+    background: linear-gradient(
+        90deg,
+        #84cc16,
+        #fbbf24
+    );
+
+    border-radius: 10px;
+    transform: translateX(-50%);
+    transition: width 0.3s ease;
+}
+
+/* Animacion de los enlaces */
+.navegacion nav a:hover {
+    color: #fde68a;
+    background: rgba(255, 255, 255, 0.12);
+    transform: translateY(-3px);
+}
+
+.navegacion nav a:hover::after,
+.navegacion nav a:focus-visible::after {
+    width: 70%;
+}
+
+/* Accesibilidad mediante teclado */
+.navegacion a:focus-visible,
+.navegacion button:focus-visible {
+    outline: 2px solid #fde68a;
+    outline-offset: 3px;
+}
+
+/* Botones del menu */
+#modo-oscuro,
+#menu-movil {
+    width: 42px;
+    height: 42px;
+    flex-shrink: 0;
+
+    background: rgba(255, 255, 255, 0.12);
+    color: #ffffff;
+
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 50%;
+
+    font-size: 19px;
+    cursor: pointer;
+
+    transition:
+        transform 0.3s ease,
+        background 0.3s ease;
+}
+
+#modo-oscuro:hover {
+    transform: rotate(15deg) scale(1.08);
+    background: rgba(255, 255, 255, 0.25);
+}
+
+#menu-movil:hover {
+    background: rgba(255, 255, 255, 0.25);
+}
+
+/* Compatibilidad con modo oscuro */
+body.oscuro .navegacion {
+    background: rgba(9, 18, 24, 0.92);
+    border-color: rgba(255, 255, 255, 0.15);
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.35);
+}
+
+/* Adaptacion a pantallas grandes */
+@media (min-width: 1101px) {
+    #menu-movil {
+        display: none;
+    }
+}
+
+/* Adaptacion a tablets y celulares */
+@media (max-width: 1100px) {
+
+    .navegacion {
+        top: 8px;
+        width: calc(100% - 20px);
+        padding: 12px 15px;
+        border-radius: 18px;
+    }
+
+    .navegacion .marca {
+        font-size: 14px;
+    }
+
+    .navegacion nav {
+        gap: 4px;
+    }
+
+    .navegacion nav a {
+        font-size: 12px;
+        padding: 10px;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .navegacion {
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    .navegacion .marca {
+        font-size: 12px;
+        white-space: normal;
+    }
+
+    .navegacion nav {
+        flex-basis: 100%;
+    }
+
+    #modo-oscuro,
+    #menu-movil {
+        width: 36px;
+        height: 36px;
+        font-size: 16px;
+    }
+}
+
+/* Preferencias de movimiento reducido */
+@media (prefers-reduced-motion: reduce) {
+
+    .navegacion,
+    .navegacion a,
+    .navegacion a::after,
+    .navegacion button {
+        transition: none;
+    }
+
+    .navegacion a:hover,
+    .navegacion button:hover {
+        transform: none;
+    }
+}
