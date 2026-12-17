@@ -5422,3 +5422,888 @@ body.oscuro .cont-portada .cont-etiqueta {
         scroll-behavior: auto !important;
     }
 }
+
+/* =========================================
+   MEJORA 17 - REVISTA DIGITAL AMBIENTAL
+========================================= */
+
+.not-pagina {
+    --not-verde: #a9edbd;
+    --not-oscuro: #062b20;
+    --not-dorado: #e8d29a;
+    font-family: "Poppins", sans-serif;
+    overflow: hidden;
+}
+
+/* PORTADA */
+
+.not-portada {
+    position: relative;
+    isolation: isolate;
+    min-height: 650px;
+    padding: 85px 7%;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    border-radius: 30px;
+    color: white;
+    background:
+        radial-gradient(
+            circle at 85% 35%,
+            #258960,
+            transparent 48%
+        ),
+        linear-gradient(
+            120deg,
+            #041b13,
+            #075638
+        );
+}
+
+.not-portada-texto {
+    position: relative;
+    width: 62%;
+    z-index: 3;
+    animation: notEntrada 1s ease both;
+}
+
+.not-etiqueta {
+    display: inline-block;
+    font-family: "Montserrat", sans-serif;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    color: #299568;
+    margin-bottom: 20px;
+}
+
+.not-portada .not-etiqueta,
+.not-final .not-etiqueta {
+    color: var(--not-verde);
+}
+
+.not-linea {
+    width: 75px;
+    height: 4px;
+    border-radius: 10px;
+    background: var(--not-dorado);
+    margin-bottom: 25px;
+}
+
+.not-portada h1 {
+    font-family: "Montserrat", sans-serif;
+    font-size: clamp(38px, 6vw, 90px);
+    font-weight: 900;
+    letter-spacing: -4px;
+    line-height: 1.08;
+    color: white;
+    margin: 15px 0 25px;
+}
+
+.not-portada h1 em {
+    display: block;
+    font-family: "Playfair Display", serif;
+    font-weight: 600;
+    color: var(--not-dorado);
+    letter-spacing: -2px;
+}
+
+.not-portada p {
+    max-width: 490px;
+    color: #dcefe0;
+    font-size: 16px;
+    line-height: 1.9;
+    margin-bottom: 30px;
+}
+
+.not-palabra {
+    position: absolute;
+    left: -20px;
+    bottom: 10px;
+    font-family: "Montserrat", sans-serif;
+    font-size: clamp(100px, 18vw, 260px);
+    font-weight: 900;
+    color: rgba(255,255,255,.035);
+    pointer-events: none;
+    z-index: -1;
+    animation: notTexto 18s ease-in-out infinite alternate;
+}
+
+.not-portada-pie {
+    position: absolute;
+    bottom: 25px;
+    left: 7%;
+    right: 7%;
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding-top: 18px;
+    border-top: 1px solid rgba(255,255,255,.25);
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: #cce4d7;
+}
+
+/* REVISTA ANIMADA */
+
+.not-portada-visual {
+    position: absolute;
+    right: 6%;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 31%;
+}
+
+.not-revista {
+    position: relative;
+    padding: 28px;
+    min-height: 350px;
+    border-radius: 5px 18px 18px 5px;
+    background: #e9f2e2;
+    color: #123d2a;
+    border-left: 12px solid #b5cbb4;
+    box-shadow: 25px 30px 65px rgba(0,0,0,.4);
+    animation: notRevista 6s ease-in-out infinite;
+}
+
+.not-revista > span {
+    font-family: "Montserrat", sans-serif;
+    font-size: 10px;
+    letter-spacing: 2px;
+    font-weight: 800;
+}
+
+.not-revista h2 {
+    font-family: "Montserrat", sans-serif;
+    font-size: clamp(24px, 3vw, 45px);
+    font-weight: 900;
+    color: #123d2a;
+    line-height: 1.1;
+    margin: 20px 0;
+}
+
+.not-revista h2 em {
+    display: block;
+    font-family: "Playfair Display", serif;
+    color: #16834b;
+}
+
+.not-revista-icono {
+    font-size: 100px;
+    text-align: center;
+    margin: 10px 0;
+}
+
+.not-revista-lineas {
+    display: grid;
+    gap: 8px;
+    margin: 20px 0;
+}
+
+.not-revista-lineas i {
+    display: block;
+    height: 4px;
+    background: #b5cbb4;
+    border-radius: 5px;
+}
+
+.not-revista-lineas i:last-child {
+    width: 65%;
+}
+
+.not-revista small {
+    font-size: 8px;
+    letter-spacing: 1px;
+    font-weight: 700;
+}
+
+.not-flotante {
+    position: absolute;
+    display: grid;
+    place-items: center;
+    width: 70px;
+    height: 70px;
+    font-size: 32px;
+    border: 1px solid rgba(255,255,255,.3);
+    background: rgba(255,255,255,.12);
+    backdrop-filter: blur(8px);
+    border-radius: 50%;
+    animation: notFlotar 4s ease-in-out infinite;
+}
+
+.not-flotante-uno {
+    top: -30px;
+    right: -25px;
+}
+
+.not-flotante-dos {
+    bottom: -20px;
+    left: -35px;
+    animation-delay: 1.5s;
+}
+
+/* BOTONES */
+
+.not-boton {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 17px 26px;
+    border-radius: 50px;
+    background: var(--not-verde);
+    color: #062b20 !important;
+    text-decoration: none !important;
+    font-family: "Montserrat", sans-serif;
+    font-size: 13px;
+    font-weight: 800;
+    transition: transform .3s, box-shadow .3s;
+}
+
+.not-boton:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 30px rgba(169,237,189,.25);
+}
+
+/* FRANJA EN MOVIMIENTO */
+
+.not-franja {
+    overflow: hidden;
+    margin: 25px 0;
+    padding: 18px 0;
+    background: #16834b;
+    color: white;
+    border-radius: 8px;
+}
+
+.not-franja-contenido {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    width: max-content;
+    animation: notFranja 30s linear infinite;
+}
+
+.not-franja-contenido span {
+    font-family: "Montserrat", sans-serif;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    white-space: nowrap;
+}
+
+.not-franja:hover .not-franja-contenido {
+    animation-play-state: paused;
+}
+
+/* INTRODUCCION */
+
+.not-introduccion {
+    max-width: 850px;
+    margin: 85px auto;
+    padding: 25px;
+    text-align: center;
+}
+
+.not-introduccion h2,
+.not-editorial h2 {
+    font-family: "Montserrat", sans-serif;
+    font-size: clamp(30px, 5vw, 58px);
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+.not-introduccion h2 em,
+.not-editorial h2 em {
+    display: block;
+    font-family: "Playfair Display", serif;
+    color: #299568;
+}
+
+.not-introduccion p {
+    max-width: 650px;
+    margin: 25px auto;
+    line-height: 1.9;
+}
+
+/* CABECERA */
+
+.not-publicaciones {
+    padding: 30px 0 60px;
+    scroll-margin-top: 120px;
+}
+
+.not-cabecera {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.not-cabecera h2 {
+    font-family: "Montserrat", sans-serif;
+    font-size: clamp(30px, 4vw, 52px);
+    font-weight: 800;
+    margin: 0;
+}
+
+#not-contador {
+    font-size: 12px;
+    font-weight: 700;
+    opacity: .85;
+}
+
+/* BUSCADOR Y ORDEN */
+
+.not-herramientas {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 18px;
+    margin-bottom: 25px;
+}
+
+.not-buscador {
+    flex: 1 1 280px;
+    min-width: 0;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 5px 16px;
+    border: 1px solid #729b82;
+    border-radius: 14px;
+}
+
+.not-buscador > span {
+    font-size: 30px;
+    color: #299568;
+}
+
+.not-buscador input {
+    flex: 1;
+    width: 100%;
+    min-width: 0;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: inherit;
+    font-family: "Poppins", sans-serif;
+    font-size: 14px;
+    padding: 14px 0;
+}
+
+.not-buscador:focus-within {
+    outline: 2px solid #299568;
+}
+
+#not-limpiar {
+    border: none;
+    background: transparent;
+    color: inherit;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.not-orden {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    font-size: 12px;
+}
+
+.not-orden select {
+    padding: 12px;
+    border: 1px solid #729b82;
+    border-radius: 10px;
+    background: #e9f2e2;
+    color: #123d2a;
+    font-family: "Poppins", sans-serif;
+    cursor: pointer;
+}
+
+/* FILTROS */
+
+.not-filtros {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 35px;
+}
+
+.not-filtro {
+    padding: 11px 20px;
+    border: 1px solid #729b82;
+    border-radius: 40px;
+    background: transparent;
+    color: inherit;
+    font-family: "Montserrat", sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background .3s, color .3s;
+}
+
+.not-filtro.activo,
+.not-filtro:hover {
+    background: #16834b;
+    border-color: #16834b;
+    color: white;
+}
+
+/* ARTICULOS */
+
+.not-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0,1fr));
+    gap: 25px;
+}
+
+.not-articulo {
+    min-width: 0;
+    overflow: hidden;
+    border: 1px solid #729b8255;
+    border-radius: 22px;
+    animation: notEntrada .6s ease both;
+    transition: box-shadow .3s, transform .3s;
+}
+
+.not-articulo:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(0,0,0,.15);
+}
+
+.not-articulo[hidden],
+.not-vacio[hidden] {
+    display: none !important;
+}
+
+.not-articulo-visual {
+    position: relative;
+    min-height: 230px;
+    display: grid;
+    place-items: center;
+    overflow: hidden;
+    background:
+        radial-gradient(
+            circle at 75% 25%,
+            #32966d,
+            transparent 60%
+        ),
+        #124e36;
+    color: white;
+}
+
+.not-articulo:nth-child(3n) .not-articulo-visual {
+    background: linear-gradient(
+        135deg,
+        #123e50,
+        #3d8b99
+    );
+}
+
+.not-articulo:nth-child(4n) .not-articulo-visual {
+    background: linear-gradient(
+        135deg,
+        #554626,
+        #aa9259
+    );
+}
+
+.not-articulo-visual img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .6s;
+}
+
+.not-articulo:hover .not-articulo-visual img {
+    transform: scale(1.06);
+}
+
+.not-articulo-icono {
+    font-size: 95px;
+    filter: drop-shadow(0 15px 20px rgba(0,0,0,.25));
+    transition: transform .4s;
+}
+
+.not-articulo:hover .not-articulo-icono {
+    transform: scale(1.12) rotate(-5deg);
+}
+
+.not-articulo-numero {
+    position: absolute;
+    top: -10px;
+    right: 10px;
+    font-family: "Montserrat", sans-serif;
+    font-size: 110px;
+    font-weight: 900;
+    opacity: .09;
+}
+
+.not-visual-marca {
+    position: absolute;
+    bottom: 18px;
+    left: 22px;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    text-shadow: 0 1px 6px #000;
+}
+
+.not-articulo-texto {
+    padding: 30px;
+}
+
+.not-metadatos {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 11px;
+    font-weight: 600;
+    color: #299568;
+}
+
+.not-articulo h3 {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(25px, 3vw, 36px);
+    line-height: 1.25;
+    margin: 18px 0;
+    overflow-wrap: anywhere;
+}
+
+.not-articulo p {
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.not-leer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-top: 25px;
+    padding-top: 18px;
+    border-top: 1px solid #729b8255;
+    color: inherit;
+    text-decoration: none !important;
+    font-weight: 700;
+    font-size: 13px;
+}
+
+.not-leer span {
+    display: grid;
+    place-items: center;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    background: #16834b;
+    color: white;
+    font-size: 20px;
+    transition: transform .3s;
+}
+
+.not-leer:hover span {
+    transform: rotate(15deg);
+}
+
+/* PUBLICACION DESTACADA */
+
+.not-articulo.not-destacado {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: 1.1fr 1fr;
+    min-height: 370px;
+}
+
+.not-destacado .not-articulo-texto {
+    padding: 45px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.not-destacado h3 {
+    font-size: clamp(30px, 4vw, 48px);
+}
+
+.not-destacado .not-articulo-icono {
+    font-size: 150px;
+}
+
+.not-destacado-etiqueta {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    z-index: 2;
+    padding: 10px 15px;
+    border-radius: 30px;
+    background: #e8d29a;
+    color: #493b1b;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+/* SIN RESULTADOS */
+
+.not-vacio {
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.not-vacio > span {
+    font-size: 65px;
+}
+
+.not-vacio h3 {
+    font-family: "Playfair Display", serif;
+    font-size: 30px;
+}
+
+#not-restablecer {
+    padding: 14px 22px;
+    border: none;
+    border-radius: 30px;
+    background: #16834b;
+    color: white;
+    cursor: pointer;
+    font-weight: 700;
+}
+
+/* SECCION EDITORIAL */
+
+.not-editorial {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 45px;
+    padding: 60px 0;
+    margin: 30px 0;
+    border-top: 1px solid #729b82;
+    border-bottom: 1px solid #729b82;
+}
+
+.not-editorial-texto {
+    line-height: 1.9;
+}
+
+/* CIERRE */
+
+.not-final {
+    background:
+        radial-gradient(
+            circle at top right,
+            #258960,
+            transparent 60%
+        ),
+        #062b20;
+    color: white;
+    padding: 75px 30px;
+    border-radius: 30px;
+    text-align: center;
+    margin: 50px 0;
+}
+
+.not-final h2 {
+    font-family: "Montserrat", sans-serif;
+    font-size: clamp(30px, 5vw, 55px);
+    font-weight: 900;
+    color: white;
+}
+
+.not-final p {
+    color: #dcefe0;
+    margin: 20px 0 30px;
+}
+
+.not-botones {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+.not-secundario {
+    background: transparent;
+    color: white !important;
+    border: 1px solid rgba(255,255,255,.5);
+}
+
+.not-pagina button:focus-visible,
+.not-pagina a:focus-visible,
+.not-pagina select:focus-visible {
+    outline: 3px solid #e8d29a;
+    outline-offset: 4px;
+}
+
+/* ANIMACIONES */
+
+@keyframes notEntrada {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes notRevista {
+    0%, 100% {
+        transform: rotate(7deg) translateY(0);
+    }
+
+    50% {
+        transform: rotate(4deg) translateY(-15px);
+    }
+}
+
+@keyframes notFlotar {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+@keyframes notTexto {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(70px);
+    }
+}
+
+@keyframes notFranja {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+
+    .not-portada {
+        min-height: 850px;
+        align-items: flex-start;
+        padding: 55px 7% 390px;
+    }
+
+    .not-portada-texto {
+        width: 100%;
+    }
+
+    .not-portada-visual {
+        width: 230px;
+        right: 50%;
+        top: auto;
+        bottom: 80px;
+        transform: translateX(50%);
+    }
+
+    .not-revista {
+        min-height: 270px;
+        padding: 20px;
+    }
+
+    .not-revista-icono {
+        font-size: 70px;
+    }
+
+    .not-flotante {
+        width: 50px;
+        height: 50px;
+        font-size: 23px;
+    }
+
+    .not-articulo.not-destacado {
+        grid-template-columns: 1fr;
+    }
+
+    .not-editorial {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .not-portada {
+        min-height: 800px;
+        border-radius: 20px;
+    }
+
+    .not-portada h1 {
+        font-size: clamp(32px, 9vw, 45px);
+        letter-spacing: -2px;
+    }
+
+    .not-portada h1 em {
+        letter-spacing: -1px;
+    }
+
+    .not-etiqueta {
+        font-size: 9px;
+        letter-spacing: 1.5px;
+    }
+
+    .not-portada-pie {
+        font-size: 8px;
+        letter-spacing: 1px;
+    }
+
+    .not-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .not-articulo-texto,
+    .not-destacado .not-articulo-texto {
+        padding: 25px;
+    }
+
+    .not-introduccion {
+        margin: 40px auto;
+    }
+
+    .not-destacado .not-articulo-icono {
+        font-size: 100px;
+    }
+
+    .not-botones {
+        flex-direction: column;
+    }
+
+    .not-filtro {
+        font-size: 11px;
+        padding: 10px 15px;
+    }
+}
+
+/* ACCESIBILIDAD */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .not-pagina *,
+    .not-pagina *::before,
+    .not-pagina *::after {
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto !important;
+    }
+}
