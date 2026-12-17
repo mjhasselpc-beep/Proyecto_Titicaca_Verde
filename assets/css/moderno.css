@@ -4004,3 +4004,743 @@ body.oscuro .cont-portada .cont-etiqueta {
         transition: none !important;
     }
 }
+
+/* =========================================
+   MEJORA 15 - SOLUCIONES AMBIENTALES
+========================================= */
+
+.sol-pagina {
+    --sol-verde: #087b50;
+    --sol-menta: #a9edbd;
+    --sol-oscuro: #062b20;
+    --sol-dorado: #e7ce87;
+    --sol-crema: #f4f7ee;
+    font-family: "Poppins", sans-serif;
+    overflow: hidden;
+}
+
+/* PORTADA */
+
+.sol-portada {
+    position: relative;
+    min-height: 650px;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    isolation: isolate;
+    padding: 85px 7%;
+    border-radius: 32px;
+    color: white;
+    background:
+        radial-gradient(
+            circle at 80% 30%,
+            #208d62 0%,
+            transparent 45%
+        ),
+        linear-gradient(
+            125deg,
+            #041c15,
+            #075638,
+            #0a7951
+        );
+}
+
+.sol-portada-contenido {
+    position: relative;
+    width: 58%;
+    z-index: 3;
+    animation: solEntrada 1s ease both;
+}
+
+.sol-etiqueta {
+    display: inline-block;
+    font-family: "Montserrat", sans-serif;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    color: #25875d;
+    margin-bottom: 20px;
+}
+
+.sol-portada .sol-etiqueta,
+.sol-final .sol-etiqueta {
+    color: var(--sol-menta);
+}
+
+.sol-portada h1 {
+    font-family: "Montserrat", sans-serif;
+    font-size: clamp(42px, 6vw, 95px);
+    font-weight: 900;
+    line-height: 1.03;
+    letter-spacing: -4px;
+    color: white;
+    margin: 15px 0 25px;
+}
+
+.sol-portada h1 em {
+    display: block;
+    font-family: "Playfair Display", serif;
+    font-weight: 600;
+    color: var(--sol-menta);
+    letter-spacing: -2px;
+}
+
+.sol-portada p {
+    max-width: 490px;
+    color: #e0f4e6;
+    line-height: 1.9;
+    font-size: 16px;
+    margin-bottom: 30px;
+}
+
+.sol-palabra {
+    position: absolute;
+    bottom: 20px;
+    left: -25px;
+    font-family: "Montserrat", sans-serif;
+    font-size: clamp(100px, 20vw, 300px);
+    font-weight: 900;
+    letter-spacing: -10px;
+    color: rgba(255,255,255,.035);
+    pointer-events: none;
+    z-index: -1;
+    animation: solPalabra 15s ease-in-out infinite alternate;
+}
+
+/* BOTONES */
+
+.sol-boton {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 17px 27px;
+    border-radius: 50px;
+    background: var(--sol-menta);
+    color: #073a26 !important;
+    font-family: "Montserrat", sans-serif;
+    font-size: 13px;
+    font-weight: 800;
+    text-decoration: none !important;
+    transition: transform .35s, box-shadow .35s;
+}
+
+.sol-boton:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 35px rgba(169,237,189,.25);
+}
+
+/* ELEMENTOS ANIMADOS */
+
+.sol-portada-visual {
+    position: absolute;
+    right: 4%;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 37%;
+    aspect-ratio: 1;
+}
+
+.sol-planeta {
+    position: absolute;
+    inset: 0;
+    display: grid;
+    place-items: center;
+    font-size: clamp(100px, 15vw, 220px);
+    filter: drop-shadow(0 20px 30px #03271b);
+    animation: solFlotar 5s ease-in-out infinite;
+}
+
+.sol-orbita {
+    position: absolute;
+    border: 1px solid rgba(255,255,255,.25);
+    border-radius: 50%;
+}
+
+.sol-orbita-uno {
+    inset: 4%;
+    animation: solGirar 20s linear infinite;
+    border-top-color: #a9edbd;
+}
+
+.sol-orbita-dos {
+    inset: -8%;
+    border-style: dashed;
+    animation: solGirar 35s linear infinite reverse;
+}
+
+.sol-elemento {
+    position: absolute;
+    font-size: 36px;
+    padding: 14px;
+    border-radius: 50%;
+    background: rgba(255,255,255,.12);
+    border: 1px solid rgba(255,255,255,.25);
+    backdrop-filter: blur(10px);
+    animation: solFlotar 4s ease-in-out infinite;
+}
+
+.sol-elemento-uno {
+    top: 0;
+    left: 10%;
+}
+
+.sol-elemento-dos {
+    right: 0;
+    top: 20%;
+    animation-delay: .7s;
+}
+
+.sol-elemento-tres {
+    bottom: 0;
+    right: 10%;
+    animation-delay: 1.4s;
+}
+
+.sol-elemento-cuatro {
+    bottom: 15%;
+    left: 0;
+    animation-delay: 2s;
+}
+
+.sol-circulo {
+    position: absolute;
+    border: 1px solid rgba(255,255,255,.08);
+    border-radius: 50%;
+    pointer-events: none;
+    z-index: -1;
+}
+
+.sol-circulo-uno {
+    width: 600px;
+    height: 600px;
+    right: -180px;
+    top: -200px;
+}
+
+.sol-circulo-dos {
+    width: 400px;
+    height: 400px;
+    left: -150px;
+    bottom: -150px;
+}
+
+.sol-portada-pie {
+    position: absolute;
+    bottom: 25px;
+    left: 7%;
+    right: 7%;
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    border-top: 1px solid rgba(255,255,255,.2);
+    padding-top: 18px;
+    font-family: "Montserrat", sans-serif;
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: #c2dfce;
+}
+
+/* INTRODUCCION */
+
+.sol-introduccion {
+    max-width: 850px;
+    margin: 90px auto;
+    text-align: center;
+    padding: 25px;
+}
+
+.sol-introduccion h2,
+.sol-compromiso-texto h2 {
+    font-family: "Montserrat", sans-serif;
+    font-size: clamp(32px, 5vw, 58px);
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+.sol-introduccion h2 em,
+.sol-compromiso-texto h2 em {
+    display: block;
+    font-family: "Playfair Display", serif;
+    color: #299568;
+}
+
+.sol-introduccion p {
+    max-width: 680px;
+    margin: 25px auto;
+    line-height: 1.9;
+}
+
+/* CABECERAS */
+
+.sol-cabecera {
+    margin-bottom: 35px;
+}
+
+.sol-cabecera h2 {
+    font-family: "Montserrat", sans-serif;
+    font-size: clamp(30px, 4vw, 52px);
+    font-weight: 800;
+    letter-spacing: -1.5px;
+}
+
+.sol-cabecera p {
+    line-height: 1.8;
+}
+
+/* TARJETAS ASIMETRICAS */
+
+.sol-soluciones {
+    padding: 35px 0 70px;
+}
+
+.sol-grid {
+    display: grid;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.sol-pagina .sol-tarjeta {
+    position: relative;
+    min-height: 340px;
+    padding: 38px;
+    overflow: hidden;
+    border-radius: 25px;
+    border: none;
+    text-align: left;
+    box-shadow: none;
+    transition: transform .4s, box-shadow .4s;
+}
+
+.sol-pagina .sol-tarjeta:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 18px 40px rgba(0,0,0,.14);
+}
+
+.sol-reciclaje {
+    grid-column: span 7;
+    background: #dcefe0 !important;
+    color: #123e28 !important;
+}
+
+.sol-agua {
+    grid-column: span 5;
+    background: #dbeef5 !important;
+    color: #17465b !important;
+}
+
+.sol-educacion {
+    grid-column: span 5;
+    background: #f4e9cc !important;
+    color: #634c1e !important;
+}
+
+.sol-conservacion {
+    grid-column: span 7;
+    background: #124e36 !important;
+    color: #f1fff5 !important;
+}
+
+.sol-numero {
+    position: absolute;
+    right: 10px;
+    top: -20px;
+    font-family: "Montserrat", sans-serif;
+    font-size: 125px;
+    font-weight: 900;
+    opacity: .07;
+    pointer-events: none;
+}
+
+.sol-icono {
+    display: block;
+    font-size: 50px;
+    margin-bottom: 25px;
+    transition: transform .4s;
+}
+
+.sol-tarjeta:hover .sol-icono {
+    transform: translateY(-8px) rotate(-8deg);
+}
+
+.sol-categoria {
+    display: block;
+    font-family: "Montserrat", sans-serif;
+    font-size: 10px;
+    letter-spacing: 2px;
+    font-weight: 800;
+}
+
+.sol-pagina .sol-tarjeta h3 {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(27px, 3vw, 42px);
+    margin: 12px 0;
+    color: inherit;
+}
+
+.sol-pagina .sol-tarjeta p {
+    color: inherit;
+    line-height: 1.8;
+    font-size: 15px;
+}
+
+.sol-pagina .sol-tarjeta details {
+    margin-top: 25px;
+    padding: 15px 0 0;
+    border: none;
+    border-top: 1px solid currentColor;
+    background: transparent;
+    color: inherit;
+}
+
+.sol-tarjeta summary {
+    cursor: pointer;
+    font-weight: 700;
+}
+
+.sol-tarjeta details ul {
+    margin: 15px 0 0;
+    padding-left: 20px;
+    line-height: 1.9;
+}
+
+/* PLAN DE ACCION */
+
+.sol-plan {
+    padding: 55px 35px;
+    border-radius: 28px;
+    background: #082f24;
+    color: white;
+    margin: 35px 0 80px;
+}
+
+.sol-plan .sol-etiqueta {
+    color: #a9edbd;
+}
+
+.sol-plan h2,
+.sol-plan h3 {
+    color: white;
+}
+
+.sol-pasos {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0,1fr));
+    gap: 25px;
+}
+
+.sol-paso {
+    padding: 25px 10px;
+    border-top: 1px solid rgba(255,255,255,.3);
+}
+
+.sol-paso > span {
+    font-family: "Montserrat", sans-serif;
+    font-size: 48px;
+    font-weight: 900;
+    color: #a9edbd;
+}
+
+.sol-paso h3 {
+    font-family: "Playfair Display", serif;
+    font-size: 28px;
+    margin: 10px 0;
+}
+
+.sol-paso p {
+    color: #cce4d7;
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+/* COMPROMISOS */
+
+.sol-compromisos {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 50px;
+    padding: 50px 0;
+}
+
+.sol-compromiso-texto p {
+    line-height: 1.9;
+}
+
+.sol-gran-icono {
+    display: inline-block;
+    font-size: 90px;
+    animation: solFlotar 5s ease-in-out infinite;
+}
+
+.sol-lista {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.sol-lista label {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 18px;
+    border: 1px solid #a5b9aa;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: background .3s, transform .3s;
+}
+
+.sol-lista label:hover {
+    transform: translateX(5px);
+}
+
+.sol-lista input {
+    width: 21px;
+    height: 21px;
+    flex-shrink: 0;
+    accent-color: #16834b;
+    cursor: pointer;
+}
+
+.sol-lista label:has(input:checked) {
+    background: #dcefe0;
+    color: #124e36;
+    border-color: #299568;
+}
+
+.sol-lista input:checked + span {
+    text-decoration: line-through;
+}
+
+.sol-lista-nota {
+    font-size: 12px;
+    line-height: 1.7;
+    opacity: .8;
+}
+
+/* FRASE */
+
+.sol-frase {
+    text-align: center;
+    padding: 65px 8%;
+    margin: 60px 0;
+    border-top: 1px solid #90ad9b;
+    border-bottom: 1px solid #90ad9b;
+}
+
+.sol-frase > span {
+    font-family: "Playfair Display", serif;
+    font-size: 100px;
+    color: #299568;
+    line-height: .8;
+}
+
+.sol-frase h2 {
+    font-family: "Playfair Display", serif;
+    font-style: italic;
+    font-size: clamp(28px, 4vw, 48px);
+    line-height: 1.4;
+}
+
+.sol-frase p {
+    font-family: "Montserrat", sans-serif;
+    font-size: 10px;
+    letter-spacing: 3px;
+    font-weight: 700;
+}
+
+/* CIERRE */
+
+.sol-final {
+    background:
+        radial-gradient(
+            circle at top right,
+            #208d62,
+            transparent 55%
+        ),
+        #062b20;
+    border-radius: 30px;
+    padding: 75px 30px;
+    color: white;
+    text-align: center;
+    margin: 40px 0;
+}
+
+.sol-final h2 {
+    font-family: "Montserrat", sans-serif;
+    font-size: clamp(32px, 5vw, 60px);
+    font-weight: 900;
+    color: white;
+}
+
+.sol-final p {
+    color: #dcefe0;
+    margin: 20px 0 30px;
+}
+
+.sol-botones {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.sol-boton-secundario {
+    background: transparent;
+    color: white !important;
+    border: 1px solid rgba(255,255,255,.5);
+}
+
+/* ANIMACIONES */
+
+@keyframes solEntrada {
+    from {
+        opacity: 0;
+        transform: translateX(-40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes solFlotar {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-15px);
+    }
+}
+
+@keyframes solGirar {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes solPalabra {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(80px);
+    }
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+
+    .sol-portada {
+        min-height: 760px;
+        align-items: flex-start;
+        padding: 55px 7% 320px;
+    }
+
+    .sol-portada-contenido {
+        width: 100%;
+    }
+
+    .sol-portada-visual {
+        width: 240px;
+        right: 50%;
+        top: auto;
+        bottom: 75px;
+        transform: translateX(50%);
+    }
+
+    .sol-planeta {
+        font-size: 130px;
+    }
+
+    .sol-elemento {
+        font-size: 25px;
+        padding: 10px;
+    }
+
+    .sol-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .sol-grid .sol-tarjeta {
+        grid-column: span 1;
+    }
+
+    .sol-pasos {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .sol-compromisos {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .sol-portada {
+        min-height: 720px;
+        border-radius: 20px;
+    }
+
+    .sol-portada h1 {
+        font-size: 43px;
+        letter-spacing: -2px;
+    }
+
+    .sol-etiqueta {
+        font-size: 9px;
+        letter-spacing: 1.5px;
+    }
+
+    .sol-grid,
+    .sol-pasos {
+        grid-template-columns: 1fr;
+    }
+
+    .sol-pagina .sol-tarjeta {
+        padding: 25px;
+        min-height: 290px;
+    }
+
+    .sol-introduccion {
+        margin: 40px auto;
+    }
+
+    .sol-portada-pie {
+        font-size: 8px;
+        letter-spacing: 1px;
+    }
+
+    .sol-plan {
+        padding: 30px 22px;
+    }
+
+    .sol-palabra {
+        font-size: 100px;
+    }
+
+    .sol-botones {
+        flex-direction: column;
+    }
+}
+
+/* ACCESIBILIDAD */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .sol-pagina *,
+    .sol-pagina *::before,
+    .sol-pagina *::after {
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto !important;
+    }
+}
