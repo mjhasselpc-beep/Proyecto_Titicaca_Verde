@@ -1084,3 +1084,180 @@ body:not(.oscuro) .tarjeta:nth-child(3n+3) {
 .footer-global a {
     color: #bef264;
 }
+
+
+/* =========================================
+   MEJORA 04 - BOTONES MODERNOS Y ANIMADOS
+   PROYECTO TITICACA VERDE
+========================================= */
+
+/* Estilo general de los botones */
+.boton,
+.hero a.boton,
+.hero a.btn,
+.hero a.btn-primary,
+.hero a.btn-secondary,
+.hero a[href] {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    padding: 16px 28px;
+    border-radius: 50px;
+
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+
+    cursor: pointer;
+
+    transition:
+        transform 0.35s ease,
+        box-shadow 0.35s ease,
+        background 0.35s ease,
+        color 0.35s ease,
+        border-color 0.35s ease;
+}
+
+/* Boton principal */
+.hero a.boton:first-of-type,
+.hero a.btn:first-of-type,
+.hero a.btn-primary {
+    background: linear-gradient(
+        120deg,
+        #15803d,
+        #22c55e,
+        #86efac
+    );
+
+    color: #052e16;
+    border: 1px solid #86efac;
+
+    box-shadow: 0 8px 25px
+        rgba(34, 197, 94, 0.25);
+}
+
+/* Boton secundario */
+.hero a.boton:nth-of-type(2),
+.hero a.btn:nth-of-type(2),
+.hero a.btn-secondary {
+    background: rgba(255, 255, 255, 0.08);
+    color: #ffffff;
+    border: 1px solid #86efac;
+
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+}
+
+/* Reflejo de luz */
+.boton::before,
+.hero a[href]::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+
+    width: 65%;
+    height: 100%;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(255, 255, 255, 0.45),
+        transparent
+    );
+
+    transform: skewX(-25deg);
+    transition: left 0.65s ease;
+    pointer-events: none;
+}
+
+/* Movimiento al pasar el cursor */
+.boton:hover,
+.hero a[href]:hover {
+    transform: translateY(-5px) scale(1.04);
+
+    box-shadow:
+        0 12px 30px rgba(34, 197, 94, 0.35),
+        0 0 18px rgba(134, 239, 172, 0.15);
+}
+
+/* Animacion del reflejo */
+.boton:hover::before,
+.hero a[href]:hover::before {
+    left: 150%;
+}
+
+/* Efecto al presionar */
+.boton:active,
+.hero a[href]:active {
+    transform: scale(0.96);
+}
+
+/* Accesibilidad con teclado */
+.boton:focus-visible,
+.hero a[href]:focus-visible {
+    outline: 3px solid #bef264;
+    outline-offset: 5px;
+}
+
+/* Boton para volver arriba */
+#subir {
+    background: linear-gradient(
+        135deg,
+        #166534,
+        #22c55e
+    );
+
+    color: #ffffff;
+    border: 1px solid #86efac;
+    border-radius: 50%;
+
+    box-shadow: 0 8px 25px
+        rgba(22, 101, 52, 0.35);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+#subir:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 30px
+        rgba(34, 197, 94, 0.45);
+}
+
+/* Adaptacion a celulares */
+@media (max-width: 768px) {
+
+    .boton,
+    .hero a[href] {
+        padding: 13px 22px;
+        font-size: 13px;
+    }
+}
+
+/* Accesibilidad: movimiento reducido */
+@media (prefers-reduced-motion: reduce) {
+
+    .boton,
+    .hero a[href],
+    .boton::before,
+    .hero a[href]::before,
+    #subir {
+        transition: none;
+        animation: none;
+    }
+
+    .boton:hover,
+    .hero a[href]:hover,
+    #subir:hover {
+        transform: none;
+    }
+}
