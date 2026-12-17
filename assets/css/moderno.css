@@ -1756,3 +1756,269 @@ body:not(.oscuro) .tarjeta:nth-child(3n+3) {
         transform: none !important;
     }
 }
+
+/* =========================================
+   COMMIT 08 - PROFUNDIDAD VISUAL
+   TITICACA VERDE
+========================================= */
+
+/* Iluminacion ambiental */
+
+.portada-editorial .portada-atmosfera {
+    z-index: 0;
+
+    background:
+        radial-gradient(
+            ellipse at 85% 15%,
+            rgba(190, 242, 100, .25),
+            transparent 45%
+        ),
+        radial-gradient(
+            ellipse at 20% 80%,
+            rgba(74, 222, 128, .18),
+            transparent 40%
+        );
+
+    animation: ambienteNatural
+        10s ease-in-out infinite alternate;
+}
+
+@keyframes ambienteNatural {
+    from {
+        opacity: .5;
+        transform: scale(1);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1.15);
+    }
+}
+
+/* Iluminacion decorativa */
+
+.portada-editorial::after {
+    content: "";
+    position: absolute;
+    top: 12%;
+    right: 8%;
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+
+    background: rgba(190, 242, 100, .12);
+    filter: blur(85px);
+
+    pointer-events: none;
+    z-index: 0;
+
+    animation: luzNatural
+        12s ease-in-out infinite alternate;
+}
+
+@keyframes luzNatural {
+    from {
+        transform: translate(0, 0);
+    }
+
+    to {
+        transform: translate(-70px, 80px);
+    }
+}
+
+/* Particulas flotantes */
+
+.portada-editorial .particula {
+    pointer-events: none;
+    z-index: 1;
+    opacity: .55;
+    filter: drop-shadow(
+        0 5px 10px rgba(0, 0, 0, .2)
+    );
+}
+
+.portada-editorial .p1 {
+    top: 12%;
+    left: 5%;
+    font-size: 35px;
+    animation: flotacionNatural 7s
+        ease-in-out infinite;
+}
+
+.portada-editorial .p2 {
+    top: 20%;
+    left: auto;
+    right: 12%;
+    font-size: 42px;
+    animation: flotacionNatural 9s
+        ease-in-out infinite reverse;
+}
+
+.portada-editorial .p3 {
+    top: auto;
+    bottom: 18%;
+    left: 45%;
+    font-size: 30px;
+    animation: flotacionNatural 11s
+        ease-in-out infinite;
+}
+
+.portada-editorial .p4 {
+    top: 45%;
+    left: auto;
+    right: 36%;
+    font-size: 22px;
+    animation: flotacionNatural 8s
+        ease-in-out infinite reverse;
+}
+
+@keyframes flotacionNatural {
+    0%, 100% {
+        transform: translateY(0) rotate(-8deg);
+    }
+
+    50% {
+        transform: translateY(-25px) rotate(12deg);
+    }
+}
+
+/* Profundidad de la tarjeta */
+
+.portada-editorial .portada-informacion {
+    overflow: hidden;
+
+    background: linear-gradient(
+        145deg,
+        rgba(255, 255, 255, .16),
+        rgba(5, 46, 22, .65)
+    );
+
+    box-shadow:
+        0 30px 80px rgba(0, 0, 0, .35),
+        inset 0 1px 0 rgba(255, 255, 255, .25);
+
+    animation:
+        entradaDerecha 1.3s
+        cubic-bezier(.22, 1, .36, 1) .8s both,
+        tarjetaFlotante 6s
+        ease-in-out 2.2s infinite;
+}
+
+@keyframes tarjetaFlotante {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+/* Reflejo sobre el cristal */
+
+.portada-informacion::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 60%;
+    height: 100%;
+
+    background: linear-gradient(
+        110deg,
+        transparent,
+        rgba(255, 255, 255, .13),
+        transparent
+    );
+
+    transform: skewX(-20deg);
+    pointer-events: none;
+
+    animation: reflejoCristal
+        9s ease-in-out infinite;
+}
+
+@keyframes reflejoCristal {
+    0%, 65% {
+        left: -100%;
+    }
+
+    90%, 100% {
+        left: 150%;
+    }
+}
+
+/* Ondas naturales */
+
+.portada-editorial .ola {
+    pointer-events: none;
+}
+
+.portada-editorial .ola1 {
+    animation: movimientoOla
+        9s ease-in-out infinite alternate;
+}
+
+.portada-editorial .ola2 {
+    animation: movimientoOla
+        13s ease-in-out infinite alternate-reverse;
+}
+
+@keyframes movimientoOla {
+    from {
+        transform: translateX(-2%) translateY(0);
+    }
+
+    to {
+        transform: translateX(2%) translateY(10px);
+    }
+}
+
+/* Profundidad del titulo */
+
+.portada-editorial .hero-contenido h1 {
+    text-shadow:
+        0 5px 15px rgba(0, 0, 0, .15),
+        0 15px 45px rgba(0, 0, 0, .25);
+}
+
+.portada-editorial .titulo-verde {
+    text-shadow:
+        0 0 35px rgba(190, 242, 100, .18),
+        0 10px 25px rgba(0, 0, 0, .2);
+}
+
+/* Adaptacion para celulares */
+
+@media (max-width: 600px) {
+
+    .portada-editorial .particula {
+        font-size: 20px;
+        opacity: .25;
+    }
+
+    .portada-editorial::after {
+        width: 150px;
+        height: 150px;
+    }
+
+    .portada-editorial .portada-informacion {
+        animation: entradaDerecha
+            1s ease-out .8s both;
+    }
+}
+
+/* Accesibilidad */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .portada-editorial::after,
+    .portada-editorial .portada-atmosfera,
+    .portada-editorial .particula,
+    .portada-editorial .portada-informacion,
+    .portada-editorial .portada-informacion::before,
+    .portada-editorial .ola {
+        animation: none !important;
+        transform: none !important;
+    }
+}
