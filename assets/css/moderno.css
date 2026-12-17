@@ -379,3 +379,885 @@ body.oscuro{
         scroll-behavior:auto!important;
     }
 }
+
+
+
+/* =========================================
+   MEJORA 01 - NUEVA IDENTIDAD VISUAL
+   PROYECTO TITICACA VERDE
+========================================= */
+
+:root {
+    --verde-oscuro: #064e3b;
+    --verde: #0d9488;
+    --verde-claro: #84cc16;
+    --azul: #0284c7;
+    --turquesa: #0d9488;
+    --dorado: #fbbf24;
+    --fondo: #ecfeff;
+    --texto: #134e4a;
+}
+
+/* Fondo general */
+body:not(.oscuro) {
+    background:
+        radial-gradient(at 0% 0%, #bbf7d0, transparent 50%),
+        radial-gradient(at 100% 40%, #bae6fd, transparent 50%),
+        radial-gradient(at 0% 100%, #fef3c7, transparent 50%),
+        #f0fdfa;
+    color: var(--texto);
+}
+
+/* Navegacion */
+.navegacion {
+    background: linear-gradient(
+        100deg,
+        #064e3b,
+        #0f766e,
+        #075985
+    );
+}
+
+.navegacion nav a:hover {
+    color: #fde68a;
+}
+
+/* Portada principal */
+.hero.portada-nueva {
+    background-image:
+        linear-gradient(
+            120deg,
+            #064e3be6,
+            #0369a1b3,
+            #0f766ecc
+        ),
+        url('https://commons.wikimedia.org/wiki/Special:FilePath/Lake_Titicaca_Puno_Peru.jpg?width=1600');
+    background-color: #0369a1;
+    background-size: cover;
+    background-position: center;
+}
+
+/* Titulo de la portada */
+.hero h1 {
+    color: #ffffff;
+    text-shadow: 0 5px 25px #0005;
+}
+
+.hero h2 {
+    color: #fde68a;
+}
+
+/* Etiqueta superior */
+.hero .etiqueta {
+    color: #ffffff;
+    background: #ffffff20;
+    border-color: #a7f3d0;
+}
+
+/* Estadisticas */
+body:not(.oscuro) .estadisticas {
+    background: linear-gradient(
+        120deg,
+        #064e3b,
+        #0f766e,
+        #075985
+    );
+    color: white;
+}
+
+body:not(.oscuro) .estadisticas h2 {
+    color: #fde68a;
+}
+
+body:not(.oscuro) .estadisticas p {
+    color: #ffffff;
+}
+
+/* Titulos de secciones */
+body:not(.oscuro) .titulo-seccion {
+    color: #075985;
+}
+
+body:not(.oscuro) .introduccion h2 {
+    color: #0f766e;
+}
+
+/* Tarjetas */
+body:not(.oscuro) .tarjeta {
+    background: #ffffff;
+    border-top: 5px solid #0d9488;
+}
+
+body:not(.oscuro) .tarjeta:nth-child(3n+2) {
+    border-top-color: #0284c7;
+}
+
+body:not(.oscuro) .tarjeta:nth-child(3n+3) {
+    border-top-color: #ca8a04;
+}
+
+body:not(.oscuro) .tarjeta h3 {
+    color: #075985;
+}
+
+/* Barra de progreso */
+#progreso {
+    background: linear-gradient(
+        90deg,
+        #84cc16,
+        #0ea5e9,
+        #fbbf24
+    );
+}
+
+/* Pie de pagina */
+.footer-global {
+    background: linear-gradient(
+        120deg,
+        #022c22,
+        #134e4a,
+        #0c4a6e
+    );
+}
+
+.footer-global a {
+    color: #fde68a;
+}
+
+
+/* =========================================
+   MEJORA 02 - IDENTIDAD TIPOGRAFICA
+   PROYECTO TITICACA VERDE
+========================================= */
+
+:root {
+    --fuente-titulos: 'Montserrat', sans-serif;
+    --fuente-editorial: 'Playfair Display', Georgia, serif;
+    --fuente-textos: 'Poppins', sans-serif;
+}
+
+/* Tipografia general */
+body {
+    font-family: var(--fuente-textos);
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* Marca principal */
+.marca {
+    font-family: var(--fuente-titulos);
+    font-weight: 900;
+    letter-spacing: 1px;
+}
+
+/* Titulo principal de portada */
+.hero h1 {
+    font-family: var(--fuente-titulos);
+    font-size: clamp(36px, 7vw, 95px);
+    font-weight: 900;
+    letter-spacing: -0.045em;
+    line-height: 1.05;
+    overflow-wrap: break-word;
+}
+
+/* Frase principal */
+.hero h2 {
+    font-family: var(--fuente-editorial);
+    font-size: clamp(22px, 3vw, 40px);
+    font-weight: 600;
+    font-style: italic;
+    line-height: 1.4;
+}
+
+/* Descripcion de portada */
+.hero p {
+    font-family: var(--fuente-textos);
+    font-size: clamp(15px, 1.5vw, 18px);
+    font-weight: 400;
+    line-height: 1.9;
+}
+
+/* Etiquetas y subtitulos */
+.etiqueta,
+.subtitulo {
+    font-family: var(--fuente-titulos);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+/* Titulos generales */
+h1,
+h2,
+h3,
+h4 {
+    font-family: var(--fuente-titulos);
+}
+
+/* Titulos editoriales */
+.introduccion h2,
+.titulo-seccion {
+    font-family: var(--fuente-editorial);
+    font-size: clamp(28px, 4vw, 48px);
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+/* Titulos de tarjetas */
+.tarjeta h3 {
+    font-family: var(--fuente-titulos);
+    font-size: 22px;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+}
+
+/* Descripcion de tarjetas */
+.tarjeta p {
+    font-family: var(--fuente-textos);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* Numeros de las estadisticas */
+.estadisticas h2 {
+    font-family: var(--fuente-titulos);
+    font-weight: 900;
+    font-variant-numeric: tabular-nums;
+    letter-spacing: -2px;
+}
+
+/* Navegacion */
+.navegacion nav a {
+    font-family: var(--fuente-textos);
+    font-size: 13px;
+    font-weight: 500;
+}
+
+/* Botones y formularios */
+.boton,
+button,
+input,
+textarea,
+select {
+    font-family: var(--fuente-textos);
+}
+
+/* Pie de pagina */
+.footer-global h2 {
+    font-family: var(--fuente-titulos);
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+/* Adaptacion a celulares */
+@media (max-width: 768px) {
+
+    .hero h1 {
+        font-size: clamp(30px, 8vw, 48px);
+        letter-spacing: -1px;
+    }
+
+    .hero h2 {
+        font-size: 24px;
+    }
+
+    .hero p {
+        font-size: 14px;
+    }
+
+    .titulo-seccion,
+    .introduccion h2 {
+        font-size: 30px;
+    }
+
+    .etiqueta {
+        letter-spacing: 1px;
+    }
+}
+
+
+/* =========================================
+   MEJORA 03 - MENU FLOTANTE MODERNO
+   PROYECTO TITICACA VERDE
+========================================= */
+
+/* Contenedor principal del menu */
+.navegacion {
+    position: sticky;
+    top: 12px;
+    z-index: 1000;
+
+    width: calc(100% - 32px);
+    max-width: 1600px;
+    box-sizing: border-box;
+    margin: 12px auto 20px;
+    padding: 16px 22px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+
+    background: rgba(6, 78, 59, 0.88);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 22px;
+
+    box-shadow:
+        0 12px 35px rgba(6, 78, 59, 0.22),
+        inset 0 1px 0 rgba(255, 255, 255, 0.15);
+
+    transition:
+        background 0.35s ease,
+        box-shadow 0.35s ease;
+}
+
+/* Efecto al pasar sobre el menu */
+.navegacion:hover {
+    background: rgba(6, 78, 59, 0.96);
+    box-shadow: 0 15px 40px rgba(6, 78, 59, 0.30);
+}
+
+/* Marca del proyecto */
+.navegacion .marca {
+    color: #ffffff;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 900;
+    font-size: 17px;
+    letter-spacing: 0.5px;
+    text-decoration: none;
+    white-space: nowrap;
+
+    transition:
+        color 0.3s ease,
+        transform 0.3s ease;
+}
+
+.navegacion .marca:hover {
+    color: #bef264;
+    transform: scale(1.04);
+}
+
+/* Distribucion de los enlaces */
+.navegacion nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 5px;
+}
+
+/* Enlaces del menu */
+.navegacion nav a {
+    position: relative;
+    display: inline-block;
+    padding: 10px 9px;
+
+    color: #ffffff;
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    font-weight: 500;
+    text-decoration: none;
+
+    border-radius: 10px;
+
+    transition:
+        color 0.3s ease,
+        background 0.3s ease,
+        transform 0.3s ease;
+}
+
+/* Linea animada */
+.navegacion nav a::after {
+    content: "";
+    position: absolute;
+    bottom: 4px;
+    left: 50%;
+
+    width: 0;
+    height: 2px;
+
+    background: linear-gradient(
+        90deg,
+        #84cc16,
+        #fbbf24
+    );
+
+    border-radius: 10px;
+    transform: translateX(-50%);
+    transition: width 0.3s ease;
+}
+
+/* Animacion de los enlaces */
+.navegacion nav a:hover {
+    color: #fde68a;
+    background: rgba(255, 255, 255, 0.12);
+    transform: translateY(-3px);
+}
+
+.navegacion nav a:hover::after,
+.navegacion nav a:focus-visible::after {
+    width: 70%;
+}
+
+/* Accesibilidad mediante teclado */
+.navegacion a:focus-visible,
+.navegacion button:focus-visible {
+    outline: 2px solid #fde68a;
+    outline-offset: 3px;
+}
+
+/* Botones del menu */
+#modo-oscuro,
+#menu-movil {
+    width: 42px;
+    height: 42px;
+    flex-shrink: 0;
+
+    background: rgba(255, 255, 255, 0.12);
+    color: #ffffff;
+
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 50%;
+
+    font-size: 19px;
+    cursor: pointer;
+
+    transition:
+        transform 0.3s ease,
+        background 0.3s ease;
+}
+
+#modo-oscuro:hover {
+    transform: rotate(15deg) scale(1.08);
+    background: rgba(255, 255, 255, 0.25);
+}
+
+#menu-movil:hover {
+    background: rgba(255, 255, 255, 0.25);
+}
+
+/* Compatibilidad con modo oscuro */
+body.oscuro .navegacion {
+    background: rgba(9, 18, 24, 0.92);
+    border-color: rgba(255, 255, 255, 0.15);
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.35);
+}
+
+/* Adaptacion a pantallas grandes */
+@media (min-width: 1101px) {
+    #menu-movil {
+        display: none;
+    }
+}
+
+/* Adaptacion a tablets y celulares */
+@media (max-width: 1100px) {
+
+    .navegacion {
+        top: 8px;
+        width: calc(100% - 20px);
+        padding: 12px 15px;
+        border-radius: 18px;
+    }
+
+    .navegacion .marca {
+        font-size: 14px;
+    }
+
+    .navegacion nav {
+        gap: 4px;
+    }
+
+    .navegacion nav a {
+        font-size: 12px;
+        padding: 10px;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .navegacion {
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    .navegacion .marca {
+        font-size: 12px;
+        white-space: normal;
+    }
+
+    .navegacion nav {
+        flex-basis: 100%;
+    }
+
+    #modo-oscuro,
+    #menu-movil {
+        width: 36px;
+        height: 36px;
+        font-size: 16px;
+    }
+}
+
+/* Preferencias de movimiento reducido */
+@media (prefers-reduced-motion: reduce) {
+
+    .navegacion,
+    .navegacion a,
+    .navegacion a::after,
+    .navegacion button {
+        transition: none;
+    }
+
+    .navegacion a:hover,
+    .navegacion button:hover {
+        transform: none;
+    }
+}
+
+
+/* =========================================
+   AJUSTE DE COLORES - ESTILO NATURAL VERDE
+   PROYECTO TITICACA VERDE
+========================================= */
+
+:root {
+    --verde-oscuro: #052e16;
+    --verde: #15803d;
+    --verde-claro: #4ade80;
+    --turquesa: #166534;
+    --dorado: #bef264;
+}
+
+/* Fondo general en modo claro */
+body:not(.oscuro) {
+    background: linear-gradient(
+        135deg,
+        #dcfce7,
+        #f0fdf4,
+        #ecfccb
+    );
+    color: #14532d;
+}
+
+/* Fondo general en modo oscuro */
+body.oscuro {
+    background: linear-gradient(
+        135deg,
+        #061910,
+        #0a2418,
+        #102d1c
+    );
+}
+
+/* Menu flotante en modo claro */
+header.navegacion {
+    background: linear-gradient(
+        120deg,
+        rgba(5, 46, 22, 0.94),
+        rgba(22, 101, 52, 0.90),
+        rgba(21, 128, 61, 0.85)
+    );
+    border: 1px solid rgba(134, 239, 172, 0.35);
+}
+
+/* Menu flotante en modo oscuro */
+body.oscuro header.navegacion {
+    background: linear-gradient(
+        120deg,
+        rgba(5, 25, 15, 0.94),
+        rgba(20, 65, 35, 0.90),
+        rgba(22, 83, 45, 0.85)
+    );
+    border: 1px solid rgba(134, 239, 172, 0.25);
+}
+
+/* Portada con degradado verde */
+.hero.portada-nueva {
+    background-image:
+        linear-gradient(
+            125deg,
+            rgba(5, 46, 22, 0.82),
+            rgba(20, 83, 45, 0.65),
+            rgba(21, 128, 61, 0.48)
+        ),
+        url('https://commons.wikimedia.org/wiki/Special:FilePath/Lake_Titicaca_Puno_Peru.jpg?width=1600');
+
+    background-color: #14532d;
+    background-size: cover;
+    background-position: center;
+}
+
+/* Titulo principal */
+.hero h1 {
+    color: #ffffff;
+    text-shadow: 0 5px 25px rgba(0, 0, 0, 0.30);
+}
+
+/* Frase principal */
+.hero h2 {
+    color: #d9f99d;
+}
+
+/* Etiqueta de portada */
+.hero .etiqueta {
+    background: rgba(134, 239, 172, 0.12);
+    border-color: #86efac;
+    color: #ffffff;
+}
+
+/* Enlaces del menu */
+.navegacion nav a:hover,
+body.oscuro .navegacion nav a:hover {
+    color: #bef264;
+    background: rgba(134, 239, 172, 0.12);
+}
+
+/* Linea animada del menu */
+.navegacion nav a::after {
+    background: linear-gradient(
+        90deg,
+        #4ade80,
+        #bef264
+    );
+}
+
+/* Estadisticas */
+body:not(.oscuro) .estadisticas,
+body.oscuro .estadisticas {
+    background: linear-gradient(
+        135deg,
+        #052e16,
+        #14532d,
+        #166534
+    );
+    color: #ffffff;
+}
+
+body .estadisticas h2 {
+    color: #bef264;
+}
+
+/* Titulos de secciones */
+body:not(.oscuro) .titulo-seccion,
+body:not(.oscuro) .introduccion h2,
+body:not(.oscuro) .tarjeta h3 {
+    color: #166534;
+}
+
+/* Bordes de las tarjetas */
+body:not(.oscuro) .tarjeta {
+    border-top-color: #16a34a;
+}
+
+body:not(.oscuro) .tarjeta:nth-child(3n+2) {
+    border-top-color: #4ade80;
+}
+
+body:not(.oscuro) .tarjeta:nth-child(3n+3) {
+    border-top-color: #84cc16;
+}
+
+/* Barra de progreso */
+#progreso {
+    background: linear-gradient(
+        90deg,
+        #15803d,
+        #4ade80,
+        #bef264
+    );
+}
+
+/* Pie de pagina */
+.footer-global {
+    background: linear-gradient(
+        135deg,
+        #052e16,
+        #14532d,
+        #166534
+    );
+}
+
+.footer-global a {
+    color: #bef264;
+}
+
+
+/* =========================================
+   MEJORA 04 - BOTONES MODERNOS Y ANIMADOS
+   PROYECTO TITICACA VERDE
+========================================= */
+
+/* Estilo general de los botones */
+.boton,
+.hero a.boton,
+.hero a.btn,
+.hero a.btn-primary,
+.hero a.btn-secondary,
+.hero a[href] {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    padding: 16px 28px;
+    border-radius: 50px;
+
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+
+    cursor: pointer;
+
+    transition:
+        transform 0.35s ease,
+        box-shadow 0.35s ease,
+        background 0.35s ease,
+        color 0.35s ease,
+        border-color 0.35s ease;
+}
+
+/* Boton principal */
+.hero a.boton:first-of-type,
+.hero a.btn:first-of-type,
+.hero a.btn-primary {
+    background: linear-gradient(
+        120deg,
+        #15803d,
+        #22c55e,
+        #86efac
+    );
+
+    color: #052e16;
+    border: 1px solid #86efac;
+
+    box-shadow: 0 8px 25px
+        rgba(34, 197, 94, 0.25);
+}
+
+/* Boton secundario */
+.hero a.boton:nth-of-type(2),
+.hero a.btn:nth-of-type(2),
+.hero a.btn-secondary {
+    background: rgba(255, 255, 255, 0.08);
+    color: #ffffff;
+    border: 1px solid #86efac;
+
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+}
+
+/* Reflejo de luz */
+.boton::before,
+.hero a[href]::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+
+    width: 65%;
+    height: 100%;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(255, 255, 255, 0.45),
+        transparent
+    );
+
+    transform: skewX(-25deg);
+    transition: left 0.65s ease;
+    pointer-events: none;
+}
+
+/* Movimiento al pasar el cursor */
+.boton:hover,
+.hero a[href]:hover {
+    transform: translateY(-5px) scale(1.04);
+
+    box-shadow:
+        0 12px 30px rgba(34, 197, 94, 0.35),
+        0 0 18px rgba(134, 239, 172, 0.15);
+}
+
+/* Animacion del reflejo */
+.boton:hover::before,
+.hero a[href]:hover::before {
+    left: 150%;
+}
+
+/* Efecto al presionar */
+.boton:active,
+.hero a[href]:active {
+    transform: scale(0.96);
+}
+
+/* Accesibilidad con teclado */
+.boton:focus-visible,
+.hero a[href]:focus-visible {
+    outline: 3px solid #bef264;
+    outline-offset: 5px;
+}
+
+/* Boton para volver arriba */
+#subir {
+    background: linear-gradient(
+        135deg,
+        #166534,
+        #22c55e
+    );
+
+    color: #ffffff;
+    border: 1px solid #86efac;
+    border-radius: 50%;
+
+    box-shadow: 0 8px 25px
+        rgba(22, 101, 52, 0.35);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+#subir:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 30px
+        rgba(34, 197, 94, 0.45);
+}
+
+/* Adaptacion a celulares */
+@media (max-width: 768px) {
+
+    .boton,
+    .hero a[href] {
+        padding: 13px 22px;
+        font-size: 13px;
+    }
+}
+
+/* Accesibilidad: movimiento reducido */
+@media (prefers-reduced-motion: reduce) {
+
+    .boton,
+    .hero a[href],
+    .boton::before,
+    .hero a[href]::before,
+    #subir {
+        transition: none;
+        animation: none;
+    }
+
+    .boton:hover,
+    .hero a[href]:hover,
+    #subir:hover {
+        transform: none;
+    }
+}
