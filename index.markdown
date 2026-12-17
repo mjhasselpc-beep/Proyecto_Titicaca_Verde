@@ -195,49 +195,76 @@ permalink: /
 
 </section>
 
-<!-- EXPLORACION Y BUSCADOR -->
+<!-- EXPLORACION EDITORIAL -->
 
-<section id="explorar">
+<section id="explorar" class="exploracion-editorial">
 
-    <h2 class="titulo-seccion">
-        Descubre nuestro lago
-    </h2>
+    <div class="explorar-cabecera">
 
-    <input
-        id="buscador"
-        class="buscador"
-        type="search"
-        placeholder="Buscar biodiversidad, contaminación, soluciones..."
-        aria-label="Buscar contenido">
+        <span class="explorar-etiqueta">
+            EXPLORA · APRENDE · PROTEGE
+        </span>
 
-    <p id="sin-resultados" hidden>
+        <h2 class="titulo-seccion">
+            Descubre nuestro <em>lago.</em>
+        </h2>
+
+        <p>
+            Un patrimonio natural lleno de historias,
+            desafíos y oportunidades para construir
+            un futuro sostenible.
+        </p>
+
+    </div>
+
+    <div class="explorar-busqueda">
+
+        <span aria-hidden="true">⌕</span>
+
+        <input
+            id="buscador"
+            class="buscador"
+            type="search"
+            placeholder="¿Qué deseas descubrir?"
+            aria-label="Buscar contenido">
+
+    </div>
+
+    <p id="sin-resultados" role="status" hidden>
         No se encontraron resultados.
+        Intenta con otra palabra.
     </p>
 
-    <div class="tarjetas" id="tarjetas-inicio">
+    <div class="tarjetas tarjetas-editoriales"
+         id="tarjetas-inicio">
 
         <!-- BIODIVERSIDAD -->
 
-        <article class="tarjeta">
+        <article class="tarjeta editorial-grande editorial-foto">
 
             <img
                 src="https://commons.wikimedia.org/wiki/Special:FilePath/Totoral_a_la_orilla_del_lago_Titicaca.jpg?width=800"
-                alt="Totorales del lago Titicaca">
+                alt="Totorales del lago Titicaca"
+                loading="lazy">
+
+            <span class="editorial-numero">01</span>
 
             <div class="tarjeta-contenido">
 
-                <span class="flotante">🌿</span>
+                <span class="editorial-categoria">
+                    VIDA NATURAL
+                </span>
 
                 <h3>Biodiversidad</h3>
 
                 <p>
                     Descubre la flora, fauna y especies
-                    nativas del lago Titicaca.
+                    nativas que hacen único al Titicaca.
                 </p>
 
                 <a class="boton"
                    href="{{ '/biodiversidad/' | relative_url }}">
-                    Ver más →
+                    Explorar naturaleza →
                 </a>
 
             </div>
@@ -246,26 +273,31 @@ permalink: /
 
         <!-- CONTAMINACION -->
 
-        <article class="tarjeta">
+        <article class="tarjeta editorial-foto">
 
             <img
                 src="https://commons.wikimedia.org/wiki/Special:FilePath/Lake_Titicaca%2C_Bol%C3%ADvia.jpg?width=800"
-                alt="Vista del lago Titicaca">
+                alt="Vista del lago Titicaca"
+                loading="lazy">
+
+            <span class="editorial-numero">02</span>
 
             <div class="tarjeta-contenido">
 
-                <span class="flotante">🌊</span>
+                <span class="editorial-categoria">
+                    DESAFIOS AMBIENTALES
+                </span>
 
                 <h3>Contaminación</h3>
 
                 <p>
-                    Conoce las causas y consecuencias
-                    de los problemas ambientales.
+                    Conoce los problemas ambientales
+                    que amenazan nuestro lago.
                 </p>
 
                 <a class="boton"
                    href="{{ '/contaminacion/' | relative_url }}">
-                    Ver más →
+                    Conocer más →
                 </a>
 
             </div>
@@ -274,26 +306,31 @@ permalink: /
 
         <!-- SOLUCIONES -->
 
-        <article class="tarjeta">
+        <article class="tarjeta editorial-foto">
 
             <img
                 src="https://commons.wikimedia.org/wiki/Special:FilePath/Lago_Titicaca%2C_letreo_cuidado_medioambiental.jpg?width=800"
-                alt="Conservación ambiental del lago Titicaca">
+                alt="Mensaje de conservación ambiental"
+                loading="lazy">
+
+            <span class="editorial-numero">03</span>
 
             <div class="tarjeta-contenido">
 
-                <span class="flotante">♻️</span>
+                <span class="editorial-categoria">
+                    ACCIONES POSITIVAS
+                </span>
 
                 <h3>Soluciones</h3>
 
                 <p>
                     Aprende cómo contribuir a la
-                    protección de nuestro patrimonio natural.
+                    protección del patrimonio natural.
                 </p>
 
                 <a class="boton"
                    href="{{ '/soluciones/' | relative_url }}">
-                    Ver más →
+                    Actúa por el cambio →
                 </a>
 
             </div>
@@ -302,61 +339,100 @@ permalink: /
 
         <!-- GALERIA -->
 
-        <article class="tarjeta tarjeta-contenido">
+        <article class="tarjeta editorial-grande editorial-foto">
 
-            <span class="flotante">📷</span>
+            <img
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/Lake_Titicaca_Puno_Peru.jpg?width=1600"
+                alt="Paisaje panorámico del lago Titicaca"
+                loading="lazy">
 
-            <h3>Galería fotográfica</h3>
+            <span class="editorial-numero">04</span>
 
-            <p>
-                Explora imágenes de nuestro lago
-                y su entorno natural.
-            </p>
+            <div class="tarjeta-contenido">
 
-            <a class="boton"
-               href="{{ '/galeria/' | relative_url }}">
-                Ver galería →
-            </a>
+                <span class="editorial-categoria">
+                    PAISAJES E HISTORIAS
+                </span>
+
+                <h3>Galería fotográfica</h3>
+
+                <p>
+                    Viaja visualmente por los paisajes
+                    y la riqueza natural del altiplano.
+                </p>
+
+                <a class="boton"
+                   href="{{ '/galeria/' | relative_url }}">
+                    Descubrir fotografías →
+                </a>
+
+            </div>
 
         </article>
 
         <!-- NOTICIAS -->
 
-        <article class="tarjeta tarjeta-contenido">
+        <article class="tarjeta editorial-noticias editorial-grande">
 
-            <span class="flotante">📰</span>
+            <span class="editorial-numero">05</span>
 
-            <h3>Noticias ambientales</h3>
+            <span class="editorial-decoracion"
+                  aria-hidden="true">NEWS</span>
 
-            <p>
-                Consulta nuestras publicaciones
-                y novedades.
-            </p>
+            <div class="tarjeta-contenido">
 
-            <a class="boton"
-               href="{{ '/noticias/' | relative_url }}">
-                Leer noticias →
-            </a>
+                <span class="editorial-icono">📰</span>
+
+                <span class="editorial-categoria">
+                    ACTUALIDAD AMBIENTAL
+                </span>
+
+                <h3>Noticias ambientales</h3>
+
+                <p>
+                    Mantente informado sobre las
+                    novedades y acciones de conservación.
+                </p>
+
+                <a class="boton"
+                   href="{{ '/noticias/' | relative_url }}">
+                    Leer noticias →
+                </a>
+
+            </div>
 
         </article>
 
         <!-- RETO AMBIENTAL -->
 
-        <article class="tarjeta tarjeta-contenido">
+        <article class="tarjeta editorial-reto">
 
-            <span class="flotante">🏆</span>
+            <span class="editorial-numero">06</span>
 
-            <h3>Reto ambiental</h3>
+            <span class="editorial-decoracion"
+                  aria-hidden="true">ECO</span>
 
-            <p>
-                Demuestra tus conocimientos
-                y registra tus compromisos.
-            </p>
+            <div class="tarjeta-contenido">
 
-            <a class="boton"
-               href="{{ '/participacion/' | relative_url }}">
-                Comenzar reto →
-            </a>
+                <span class="editorial-icono">🏆</span>
+
+                <span class="editorial-categoria">
+                    TU PUEDES SER EL CAMBIO
+                </span>
+
+                <h3>Reto ambiental</h3>
+
+                <p>
+                    Pon a prueba tus conocimientos
+                    y registra tus compromisos.
+                </p>
+
+                <a class="boton"
+                   href="{{ '/participacion/' | relative_url }}">
+                    Comenzar reto →
+                </a>
+
+            </div>
 
         </article>
 
